@@ -1,0 +1,90 @@
+{
+  "characterId": "LAB_DOG_02",
+  "status": "BLOCKED_HIGH_RES_SOURCE",
+  "assets": [
+    {
+      "path": "reference/expressions_panel.png",
+      "width": 452,
+      "height": 216,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        207,
+        251
+      ],
+      "sha256": "cf4c0b17dfe9f92b0e852fde572d05d97b8842480223e4d8acbbadbf9cb33544",
+      "role": "reference_only"
+    },
+    {
+      "path": "reference/master_crop.png",
+      "width": 143,
+      "height": 166,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        239,
+        251
+      ],
+      "sha256": "f26e42c4daedd1b95cc3fe1b1254b1c6ebe53ec353c29f420e8f24552864f225",
+      "role": "reference_only"
+    },
+    {
+      "path": "reference/source.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        107,
+        252
+      ],
+      "sha256": "9c729844fc2eaa80aaae187040e6fa22ab63d4af058c01d001a39ea3141b7b9c",
+      "role": "reference_only"
+    },
+    {
+      "path": "reference/sprite_reference_panel.png",
+      "width": 492,
+      "height": 216,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        219,
+        250
+      ],
+      "sha256": "4ed977e179a3b19ad7daae920318cba1c5c53309c90a1318d3e288d9b58522c9",
+      "role": "reference_only"
+    },
+    {
+      "path": "reference/turnaround_panel.png",
+      "width": 543,
+      "height": 216,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        221,
+        251
+      ],
+      "sha256": "7e222e15b070d86c9cf7c645c747f0346121dd02d75efadad28b4b3e20b87f58",
+      "role": "reference_only"
+    }
+  ],
+  "requiredViews": [
+    "master",
+    "front",
+    "three_quarter",
+    "side",
+    "back"
+  ],
+  "requiredExpressions": [
+    "neutral",
+    "happy",
+    "curious",
+    "surprised",
+    "excited",
+    "sad",
+    "worried",
+    "scared",
+    "angry",
+    "sleepy",
+    "relaxed",
+    "pain"
+  ],
+  "rigStatus": "NOT_VERIFIED",
+  "animationStatus": "NOT_VERIFIED",
+  "productionReady": false
+}

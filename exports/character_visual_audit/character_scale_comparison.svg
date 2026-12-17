@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 610" width="1380" height="610">
+  <rect width="1380" height="610" fill="#FFFFFF" />
+  <text x="32" y="34" font-family="sans-serif" font-size="18" font-weight="700" fill="#102C3A">VetShort Lab — Mevcut Karakterler Aynı Ölçek Karşılaştırması (1:1 · 420×520 Birim Tuval)</text>
+  <text x="32" y="54" font-family="sans-serif" font-size="12" fill="#536C79">Her karakter kendi özgün 420×520 koordinat ölçeğinde çizilmiş ve y=476 zemin çizgisine hizalanmıştır.</text>
+
+  <!-- Pixel measurement guide grid -->
+  <line x1="30" y1="184" x2="1350" y2="184" stroke="#102C3A" stroke-opacity="0.08" stroke-dasharray="6 6" />
+  <line x1="30" y1="324" x2="1350" y2="324" stroke="#102C3A" stroke-opacity="0.08" stroke-dasharray="6 6" />
+  <line x1="30" y1="540" x2="1350" y2="540" stroke="#167D83" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="8 4" />
+  <text x="1245" y="534" font-family="monospace" font-size="11" fill="#167D83">Zemin y=476</text>
+
+  
+    <rect x="30" y="64" width="420" height="520" rx="12" fill="#F8FAFB" stroke="#102C3A" stroke-opacity="0.14" />
+    <g transform="translate(30, 64) scale(1)">
+  
+  <defs>
+    <linearGradient id="cat_catOrangeCoat" x1="0%" y1="0%" x2="18%" y2="100%">
+      <stop offset="0%" stop-color="#F6D77A" stop-opacity="0.45" />
+      <stop offset="28%" stop-color="#EBA65A" />
+      <stop offset="100%" stop-color="#EBA65A" />
+    </linearGradient>
+    <linearGradient id="cat_catCreamFur" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="45%" stop-color="#F5EFE3" />
+      <stop offset="100%" stop-color="#F5EFE3" />
+    </linearGradient>
+    <radialGradient id="cat_catIrisTeal" cx="45%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#167D83" />
+      <stop offset="68%" stop-color="#167D83" />
+      <stop offset="100%" stop-color="#F6D77A" />
+    </radialGradient>
+    <linearGradient id="cat_catInnerEar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D95B55" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#F5EFE3" />
+    </linearGradient>
+    <clipPath id="cat_clipLeftEyeFront"><path d="M -26,0 C -20,-18 14,-20 24,-2 C 16,16 -18,17 -26,0 Z" /></clipPath>
+    <clipPath id="cat_clipRightEyeFront"><path d="M -24,-2 C -14,-20 20,-18 26,0 C 18,17 -16,16 -24,-2 Z" /></clipPath>
+    <clipPath id="cat_clipLeftEye34"><path d="M -22,-1 C -15,-17 13,-18 21,-1 C 14,15 -14,15 -22,-1 Z" /></clipPath>
+    <clipPath id="cat_clipRightEye34"><path d="M -18,-1 C -11,-17 13,-17 19,0 C 12,15 -12,15 -18,-1 Z" /></clipPath>
+    <clipPath id="cat_clipEyeSide"><path d="M -17,0 C -11,-16 12,-15 17,0 C 11,14 -11,14 -17,0 Z" /></clipPath>
+  </defs>
+  <g id="cat_layer_ground_shadow">
+    <ellipse cx="204" cy="476" rx="112" ry="16" fill="#536C79" opacity="0.2" />
+  </g>
+
+  <g id="cat_layer_tail">
+    <path d="M 122,428 C 72,418 54,370 68,318 C 80,274 114,258 124,278 C 134,298 104,334 106,368 C 108,396 130,410 144,414 Z" fill="url(#cat_catOrangeCoat)" stroke="#102C3A" stroke-width="3.6" stroke-linejoin="round" />
+    <path d="M 68,354 C 78,350 92,354 100,362 M 76,386 C 86,382 98,386 106,394 M 96,412 C 106,406 116,408 124,414" fill="none" stroke="#D95B55" stroke-width="7.2" stroke-linecap="round" opacity="0.46" />
+    <path d="M 102,268 C 118,262 128,274 124,292 C 112,292 104,300 94,298 C 88,284 94,272 102,268 Z" fill="url(#cat_catCreamFur)" stroke="#102C3A" stroke-width="3" />
+  </g>
+
+  <g id="cat_layer_hind_legs">
+    <path d="M 152,320 C 114,344 108,402 124,442 C 130,458 156,466 176,462 L 184,410 Z" fill="url(#cat_catOrangeCoat)" stroke="#102C3A" stroke-width="3.8" stroke-linejoin="round" />
+    <path d="M 118,376 C 130,378 140,382 148,388 M 120,408 C 132,410 142,414 148,420" fill="none" stroke="#D95B55" stroke-width="7" stroke-linecap="round" opacity="0.45" />
+    <path d="M 122,394 C 122,428 134,454 166,460 L 174,432 C 148,434 134,418 122,394 Z" fill="#536C79" opacity="0.24" />
+    <path d="M 142,448 C 128,454 126,472 146,474 C 166,476 178,470 176,458 C 172,448 156,444 142,448 Z" fill="url(#cat_catCreamFur)" stroke="#102C3A" stroke-width="3.2" />
+  </g>
+
+  <g id="cat_layer_torso">
+    <path d="M 178,236 C 148,266 132,332 142,396 C 148,438 182,456 218,454 C 254,452 274,418 272,366 C 270,308 260,262 240,236 Z" fill="url(#cat_catOrangeCoat)" stroke="#102C3A" stroke-width="3.8" stroke-linejoin="round" />
+    <path d="M 144,304 C 158,308 170,316 178,324 M 142,340 C 156,344 168,350 176,358" fill="none" stroke="#D95B55" stroke-width="7.5" stroke-linecap="round" opacity="0.44" />
+    <path d="M 146,352 C 146,416 172,450 214,452 C 186,440 166,406 158,348 Z" fill="#536C79" opacity="0.22" />
+  </g>
+
+  <g id="cat_layer_front_legs">
+    <path d="M 250,294 C 260,344 260,400 258,450 C 256,464 232,464 230,450 C 228,402 228,352 228,314" fill="url(#cat_catOrangeCoat)" stroke="#102C3A" stroke-width="3.6" stroke-linejoin="round" />
+    <path d="M 256,436 C 264,454 268,472 248,474 C 228,476 222,464 226,446 C 234,434 250,434 256,436 Z" fill="url(#cat_catCreamFur)" stroke="#102C3A" stroke-width="3.2" />
+  </g>
+
+  <g id="cat_layer_chest_ruff">
+    <path d="M 188,238 C 186,272 192,302 208,322 L 216,314 C 224,332 238,340 248,334 C 260,318 266,282 254,238 Z" fill="url(#cat_catCreamFur)" stroke="#102C3A" stroke-width="3.2" stroke-linejoin="round" />
+    <path d="M 192,240 C 212,256 244,254 254,238" fill="none" stroke="#167D83" stroke-width="5.2" stroke-linecap="round" />
+    <circle cx="230" cy="255" r="6.5" fill="#F6D77A" stroke="#102C3A" stroke-width="2.4" />
+  </g>
+
+  <g id="cat_layer_front_near_leg">
+    <path d="M 180,296 C 174,344 176,404 180,454 C 182,468 212,468 214,452 C 214,404 210,352 208,312" fill="url(#cat_catOrangeCoat)" stroke="#102C3A" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 178,438 C 174,458 176,474 198,476 C 218,478 224,464 218,446 C 208,434 188,434 178,438 Z" fill="url(#cat_catCreamFur)" stroke="#102C3A" stroke-width="3.3" />
+    <path d="M 192,464 L 194,474 M 206,464 L 207,474" stroke="#102C3A" stroke-width="2.2" stroke-linecap="round" />
+  </g>
+
+  <g id="cat_layer_ears">
+    <g transform="translate(274, 118) rotate(0)">
+      <path d="M 18,10 C 26,-22 24,-54 10,-64 C -6,-52 -22,-22 -26,4 Z" fill="url(#cat_catOrangeCoat)" stroke="#102C3A" stroke-width="3.6" stroke-linejoin="round" />
+      <path d="M 12,0 C 18,-20 16,-42 8,-50 C -2,-40 -10,-18 -14,-2 Z" fill="url(#cat_catInnerEar)" />
+    </g>
+    <g transform="translate(162, 118) rotate(0)">
+      <path d="M -22,12 C -34,-24 -32,-58 -14,-70 C 4,-56 26,-24 32,2 Z" fill="url(#cat_catOrangeCoat)" stroke="#102C3A" stroke-width="3.8" stroke-linejoin="round" />
+      <path d="M -14,2 C -22,-22 -20,-46 -10,-54 C 2,-42 14,-20 18,-2 Z" fill="url(#cat_catInnerEar)" />
+      <path d="M -27,-6 C -33,-3 -32,7 -25,11" fill="none" stroke="#102C3A" stroke-width="2.6" stroke-linecap="round" />
+      <path d="M -8,-4 Q -14,-16 -4,-24 Q 4,-14 8,-4 Z" fill="#F5EFE3" />
+    </g>
+  </g>
+
+  <g id="cat_layer_head">
+    <path d="M 222,96 C 184,96 154,114 144,142 C 132,154 126,164 136,172 C 130,180 132,188 144,194 C 156,218 186,234 224,234 C 262,234 288,214 294,190 C 304,184 302,174 294,166 C 296,152 292,138 284,126 C 270,104 248,96 222,96 Z" fill="url(#cat_catOrangeCoat)" stroke="#102C3A" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 152,192 C 166,218 194,228 224,228 C 250,228 272,218 284,198 C 270,220 244,232 216,232 C 184,232 160,218 152,192 Z" fill="#536C79" opacity="0.22" />
+           <path d="M 184,108 Q 222,98 260,108 Q 240,118 222,116 Q 204,118 184,108 Z" fill="#F6D77A" opacity="0.52" />
+    <path d="M 206,108 L 214,136 L 226,114 L 238,136 L 244,108 M 224,100 L 226,138" fill="none" stroke="#D95B55" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.48" />
+    <path d="M 154,162 C 164,166 172,172 178,176 M 152,176 C 162,180 170,184 176,188" fill="none" stroke="#D95B55" stroke-width="5" stroke-linecap="round" opacity="0.44" />
+    <path d="M 192,196 C 188,212 206,224 232,224 C 256,224 274,212 270,196 C 264,182 246,180 234,188 C 222,180 198,182 192,196 Z" fill="url(#cat_catCreamFur)" />
+  </g>
+
+  <g id="cat_layer_face_rig">
+    
+    <g transform="translate(198, 166) scale(0.94, 1)">
+      <path d="M -25,-1 C -16,-19 16,-19 25,-1 C 16,17 -16,17 -25,-1 Z" fill="#FFFFFF" />
+      <g clip-path="url(#cat_clipLeftEye34)">
+        <ellipse cx="0" cy="0" rx="16.5" ry="16.5" fill="url(#cat_catIrisTeal)" />
+        <path d="M -16,-16 L 16,-16 L 16,-5 Q 0,-1 -16,-5 Z" fill="#102C3A" opacity="0.22" />
+               <path d="M -13,7 Q 0,14 13,7 Q 6,16 -6,16 Z" fill="#F6D77A" opacity="0.58" />
+        <ellipse cx="0" cy="0" rx="8.2" ry="13.8" fill="#102C3A" />
+        <circle cx="-5.8" cy="-6.2" r="4.1" fill="#FFFFFF" />
+        <circle cx="5.2" cy="5.5" r="2.0" fill="#FFFFFF" opacity="0.9" />
+        <path d="M -30,-26 L 30,-26 L 30,-16.7 Q 0,-11.7 -30,-16.7 Z" fill="#EBA65A" />
+               <path d="M -28,-16.7 Q 0,-11.7 28,-16.7" fill="none" stroke="#102C3A" stroke-width="3.2" stroke-linecap="round" />
+        <path d="M -30,26 L 30,26 L 30,17.1 Q 0,11.1 -30,17.1 Z" fill="#EBA65A" />
+               <path d="M -28,17.1 Q 0,11.1 28,17.1" fill="none" stroke="#102C3A" stroke-width="2.4" stroke-linecap="round" />
+      </g>
+      <path d="M -25,-1 C -16,-19 16,-19 25,-1 C 16,17 -16,17 -25,-1 Z" fill="none" stroke="#102C3A" stroke-width="3.4" stroke-linejoin="round" />
+      <path d="M -24,-2 C -14,-18 14,-18 26,-1" fill="none" stroke="#102C3A" stroke-width="4.6" stroke-linecap="round" />
+      <g transform="translate(0, -24) rotate(0)">
+        <path d="M -16,2 Q 0,-6 16,2" fill="none" stroke="#102C3A" stroke-width="2.9" stroke-linecap="round" opacity="0.88" />
+      </g>
+    </g>
+    
+    <g transform="translate(264, 165) scale(0.84, 1)">
+      <path d="M -25,-1 C -16,-19 16,-19 25,-1 C 16,17 -16,17 -25,-1 Z" fill="#FFFFFF" />
+      <g clip-path="url(#cat_clipRightEye34)">
+        <ellipse cx="0" cy="0" rx="16.5" ry="16.5" fill="url(#cat_catIrisTeal)" />
+        <path d="M -16,-16 L 16,-16 L 16,-5 Q 0,-1 -16,-5 Z" fill="#102C3A" opacity="0.22" />
+               <path d="M -13,7 Q 0,14 13,7 Q 6,16 -6,16 Z" fill="#F6D77A" opacity="0.58" />
+        <ellipse cx="0" cy="0" rx="8.2" ry="13.8" fill="#102C3A" />
+        <circle cx="-5.8" cy="-6.2" r="4.1" fill="#FFFFFF" />
+        <circle cx="5.2" cy="5.5" r="2.0" fill="#FFFFFF" opacity="0.9" />
+        <path d="M -30,-26 L 30,-26 L 30,-16.7 Q 0,-11.7 -30,-16.7 Z" fill="#EBA65A" />
+               <path d="M -28,-16.7 Q 0,-11.7 28,-16.7" fill="none" stroke="#102C3A" stroke-width="3.2" stroke-linecap="round" />
+        <path d="M -30,26 L 30,26 L 30,17.1 Q 0,11.1 -30,17.1 Z" fill="#EBA65A" />
+               <path d="M -28,17.1 Q 0,11.1 28,17.1" fill="none" stroke="#102C3A" stroke-width="2.4" stroke-linecap="round" />
+      </g>
+      <path d="M -25,-1 C -16,-19 16,-19 25,-1 C 16,17 -16,17 -25,-1 Z" fill="none" stroke="#102C3A" stroke-width="3.4" stroke-linejoin="round" />
+      <path d="M -24,-2 C -14,-18 14,-18 26,-1" fill="none" stroke="#102C3A" stroke-width="4.6" stroke-linecap="round" />
+      <g transform="translate(0, -24) rotate(0)">
+        <path d="M -16,2 Q 0,-6 16,2" fill="none" stroke="#102C3A" stroke-width="2.9" stroke-linecap="round" opacity="0.88" />
+      </g>
+    </g>
+    <path d="M 226,189 C 226,184 246,184 246,189 C 246,195 240,200 236,200 C 232,200 226,195 226,189 Z" fill="#D95B55" stroke="#102C3A" stroke-width="2.6" stroke-linejoin="round" />
+    <ellipse cx="233" cy="188.5" rx="3.4" ry="1.5" fill="#FFFFFF" opacity="0.65" />
+    <g transform="translate(236, 206) scale(0.92, 1)">
+        <path d="M 0,-5 L 0,2 M -15,1 C -10,8 -2,8 0,2 C 2,8 10,8 15,1" fill="none" stroke="#102C3A" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+    
+  <g id="cat_layer_whiskers" stroke-linecap="round" fill="none">
+    <g transform="translate(206, 200) scale(0.88, 1)">
+      <path d="M 0,-4 Q -28,-12 -56,-8.0" stroke="#FFFFFF" stroke-width="3.2" opacity="0.92" />
+      <path d="M 0,-4 Q -28,-12 -56,-8.0" stroke="#102C3A" stroke-width="1.3" opacity="0.6" />
+      <path d="M -3,3 Q -32,1 -60,6.0" stroke="#FFFFFF" stroke-width="3.2" opacity="0.92" />
+      <path d="M -3,3 Q -32,1 -60,6.0" stroke="#102C3A" stroke-width="1.3" opacity="0.6" />
+      <path d="M -1,10 Q -26,14 -50,20.0" stroke="#FFFFFF" stroke-width="3.0" opacity="0.92" />
+      <path d="M -1,10 Q -26,14 -50,20.0" stroke="#102C3A" stroke-width="1.2" opacity="0.55" />
+    </g>
+    <g transform="translate(262, 200)">
+      <path d="M 0,-4 Q 28,-12 56,-8.0" stroke="#FFFFFF" stroke-width="3.2" opacity="0.92" />
+      <path d="M 0,-4 Q 28,-12 56,-8.0" stroke="#102C3A" stroke-width="1.3" opacity="0.6" />
+      <path d="M 3,3 Q 32,1 60,6.0" stroke="#FFFFFF" stroke-width="3.2" opacity="0.92" />
+      <path d="M 3,3 Q 32,1 60,6.0" stroke="#102C3A" stroke-width="1.3" opacity="0.6" />
+      <path d="M 1,10 Q 26,14 50,20.0" stroke="#FFFFFF" stroke-width="3.0" opacity="0.92" />
+      <path d="M 1,10 Q 26,14 50,20.0" stroke="#102C3A" stroke-width="1.2" opacity="0.55" />
+    </g>
+  </g>
+  </g>
+  
+</g>
+    <text x="240" y="570" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#102C3A">LAB_CAT_01 (V1.0)</text>
+    <text x="240" y="600" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#536C79">Turuncu Tekir Kedi · 3/4 Duruş · 420×520 (1:1)</text>
+  
+
+    <rect x="480" y="64" width="420" height="520" rx="12" fill="#F8FAFB" stroke="#102C3A" stroke-opacity="0.14" />
+    <g transform="translate(480, 64) scale(1)">
+  <g id="owner_layer_shadow">
+    <ellipse cx="210" cy="488" rx="88" ry="13" fill="#536C79" opacity="0.24" />
+  </g>
+  <g id="owner_layer_hair_back">
+    <path d="M 148 82 C 132 122, 134 196, 150 220 C 174 234, 246 234, 270 220 C 286 196, 288 122, 272 82 C 254 44, 166 44, 148 82 Z" fill="#102C3A" />
+  </g>
+  <g id="owner_layer_legs">
+    <path d="M 164 334 C 158 390, 160 442, 164 474 L 194 474 C 198 438, 202 384, 206 340 Z" fill="#102C3A" stroke="#102C3A" stroke-width="3.2" stroke-linejoin="round" />
+    <path d="M 214 340 C 218 384, 222 438, 226 474 L 256 474 C 260 442, 262 390, 256 334 Z" fill="#102C3A" stroke="#102C3A" stroke-width="3.2" stroke-linejoin="round" />
+    <path d="M 156 474 C 154 486, 194 488, 198 476 Z" fill="#536C79" stroke="#102C3A" stroke-width="3" />
+    <path d="M 222 476 C 226 488, 266 486, 264 474 Z" fill="#536C79" stroke="#102C3A" stroke-width="3" />
+  </g>
+  <g id="owner_layer_arms">
+    <path d="M 142 198 C 118 242, 114 294, 128 332 C 136 338, 152 332, 148 318 C 138 286, 144 248, 162 214 Z" fill="#167D83" stroke="#102C3A" stroke-width="3.6" stroke-linejoin="round" />
+    <circle cx="136" cy="336" r="13" fill="#F5EFE3" stroke="#102C3A" stroke-width="3" />
+    <path d="M 278 198 C 302 242, 306 294, 292 332 C 284 338, 268 332, 272 318 C 282 286, 276 248, 258 214 Z" fill="#167D83" stroke="#102C3A" stroke-width="3.6" stroke-linejoin="round" />
+    <circle cx="284" cy="336" r="13" fill="#F5EFE3" stroke="#102C3A" stroke-width="3" />
+  </g>
+  <g id="owner_layer_torso">
+    <path d="M 150 188 C 142 238, 148 308, 160 344 L 260 344 C 272 308, 278 238, 270 188 C 246 174, 174 174, 150 188 Z" fill="#167D83" stroke="#102C3A" stroke-width="3.8" stroke-linejoin="round" />
+    <path d="M 188 180 L 210 232 L 232 180 Z" fill="#F5EFE3" stroke="#102C3A" stroke-width="2.6" stroke-linejoin="round" />
+    
+      <path d="M 156 276 Q 210 292 264 276" fill="none" stroke="#102C3A" stroke-width="2.4" opacity="0.35" />
+    
+  </g>
+  <g id="owner_layer_neck_and_head">
+    <path d="M 196 154 L 224 154 L 224 184 C 214 190, 206 190, 196 184 Z" fill="#F5EFE3" stroke="#102C3A" stroke-width="3.2" />
+    <path d="M 164 106 C 164 62, 256 62, 256 106 C 258 148, 236 168, 210 168 C 184 168, 162 148, 164 106 Z" fill="#F5EFE3" stroke="#102C3A" stroke-width="3.8" />
+    <path d="M 158 108 C 162 60, 258 60, 262 108 C 246 88, 224 80, 202 86 C 184 90, 170 100, 158 108 Z" fill="#102C3A" />
+    <circle cx="210" cy="48" r="18" fill="#102C3A" />
+    <path d="M 194 48 Q 210 40 226 48" fill="none" stroke="#D95B55" stroke-width="3.5" stroke-linecap="round" />
+    
+    <g id="owner_layer_human_face">
+      <circle cx="192" cy="114" r="6.5" fill="#FFFFFF" stroke="#102C3A" stroke-width="2.2" />
+      <circle cx="192" cy="114" r="3.8" fill="#102C3A" />
+      <circle cx="190.5" cy="112.2" r="1.4" fill="#FFFFFF" />
+      <circle cx="228" cy="114" r="6.5" fill="#FFFFFF" stroke="#102C3A" stroke-width="2.2" />
+      <circle cx="228" cy="114" r="3.8" fill="#102C3A" />
+      <circle cx="226.5" cy="112.2" r="1.4" fill="#FFFFFF" />
+      
+      
+      <path d="M 184 103 Q 192 100 200 103" transform="rotate(0 192 102)" fill="none" stroke="#102C3A" stroke-width="2.6" stroke-linecap="round" />
+      <path d="M 220 103 Q 228 100 236 103" transform="rotate(0 228 102)" fill="none" stroke="#102C3A" stroke-width="2.6" stroke-linecap="round" />
+      <path d="M 210 118 Q 214 128 208 130" fill="none" stroke="#102C3A" stroke-width="2.2" stroke-linecap="round" />
+      <path d="M 200 140 Q 210 145 220 140" fill="none" stroke="#102C3A" stroke-width="2.5" stroke-linecap="round" />
+    </g>
+  
+  </g>
+</g>
+    <text x="690" y="570" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#102C3A">LAB_OWNER_FEMALE_01 (V1.0)</text>
+    <text x="690" y="600" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#536C79">Elif (Hayvan Sahibi) · Ön Duruş · 420×520 (1:1)</text>
+  
+
+    <rect x="930" y="64" width="420" height="520" rx="12" fill="#F8FAFB" stroke="#102C3A" stroke-opacity="0.14" />
+    <g transform="translate(930, 64) scale(1)">
+  <g id="vet_layer_shadow">
+    <ellipse cx="210" cy="488" rx="88" ry="13" fill="#536C79" opacity="0.24" />
+  </g>
+  <g id="vet_layer_hair_back">
+    <path d="M 148 82 C 132 122, 134 196, 150 220 C 174 234, 246 234, 270 220 C 286 196, 288 122, 272 82 C 254 44, 166 44, 148 82 Z" fill="#102C3A" />
+  </g>
+  <g id="vet_layer_legs">
+    <path d="M 164 334 C 158 390, 160 442, 164 474 L 194 474 C 198 438, 202 384, 206 340 Z" fill="#102C3A" stroke="#102C3A" stroke-width="3.2" stroke-linejoin="round" />
+    <path d="M 214 340 C 218 384, 222 438, 226 474 L 256 474 C 260 442, 262 390, 256 334 Z" fill="#102C3A" stroke="#102C3A" stroke-width="3.2" stroke-linejoin="round" />
+    <path d="M 156 474 C 154 486, 194 488, 198 476 Z" fill="#FFFFFF" stroke="#102C3A" stroke-width="3" />
+    <path d="M 222 476 C 226 488, 266 486, 264 474 Z" fill="#FFFFFF" stroke="#102C3A" stroke-width="3" />
+  </g>
+  <g id="vet_layer_arms">
+    <path d="M 142 198 C 118 242, 114 294, 128 332 C 136 338, 152 332, 148 318 C 138 286, 144 248, 162 214 Z" fill="#FFFFFF" stroke="#102C3A" stroke-width="3.6" stroke-linejoin="round" />
+    <circle cx="136" cy="336" r="13" fill="#F5EFE3" stroke="#102C3A" stroke-width="3" />
+    <path d="M 278 198 C 302 242, 306 294, 292 332 C 284 338, 268 332, 272 318 C 282 286, 276 248, 258 214 Z" fill="#FFFFFF" stroke="#102C3A" stroke-width="3.6" stroke-linejoin="round" />
+    <circle cx="284" cy="336" r="13" fill="#F5EFE3" stroke="#102C3A" stroke-width="3" />
+  </g>
+  <g id="vet_layer_torso">
+    <path d="M 150 188 C 142 238, 148 308, 160 344 L 260 344 C 272 308, 278 238, 270 188 C 246 174, 174 174, 150 188 Z" fill="#FFFFFF" stroke="#102C3A" stroke-width="3.8" stroke-linejoin="round" />
+    <path d="M 188 180 L 210 232 L 232 180 Z" fill="#167D83" stroke="#102C3A" stroke-width="2.6" stroke-linejoin="round" />
+    
+      <path d="M 178 182 C 166 218, 176 254, 210 258 C 244 254, 254 218, 242 182" fill="none" stroke="#536C79" stroke-width="5.5" stroke-linecap="round" />
+      <circle cx="210" cy="264" r="10" fill="#536C79" stroke="#102C3A" stroke-width="2.8" />
+      <circle cx="210" cy="264" r="4.5" fill="#FFFFFF" />
+      <rect x="228" y="226" width="22" height="12" rx="3" fill="#167D83" stroke="#102C3A" stroke-width="2" />
+    
+  </g>
+  <g id="vet_layer_neck_and_head">
+    <path d="M 196 154 L 224 154 L 224 184 C 214 190, 206 190, 196 184 Z" fill="#F5EFE3" stroke="#102C3A" stroke-width="3.2" />
+    <path d="M 164 106 C 164 62, 256 62, 256 106 C 258 148, 236 168, 210 168 C 184 168, 162 148, 164 106 Z" fill="#F5EFE3" stroke="#102C3A" stroke-width="3.8" />
+    <path d="M 158 108 C 162 60, 258 60, 262 108 C 246 88, 224 80, 202 86 C 184 90, 170 100, 158 108 Z" fill="#102C3A" />
+    <circle cx="210" cy="48" r="18" fill="#102C3A" />
+    <rect x="200" y="42" width="20" height="5" rx="2.5" fill="#167D83" />
+    
+    <g id="vet_layer_human_face">
+      <circle cx="192" cy="114" r="6.5" fill="#FFFFFF" stroke="#102C3A" stroke-width="2.2" />
+      <circle cx="192" cy="114" r="3.8" fill="#102C3A" />
+      <circle cx="190.5" cy="112.2" r="1.4" fill="#FFFFFF" />
+      <circle cx="228" cy="114" r="6.5" fill="#FFFFFF" stroke="#102C3A" stroke-width="2.2" />
+      <circle cx="228" cy="114" r="3.8" fill="#102C3A" />
+      <circle cx="226.5" cy="112.2" r="1.4" fill="#FFFFFF" />
+      
+      
+      <path d="M 184 103 Q 192 100 200 103" transform="rotate(0 192 102)" fill="none" stroke="#102C3A" stroke-width="2.6" stroke-linecap="round" />
+      <path d="M 220 103 Q 228 100 236 103" transform="rotate(0 228 102)" fill="none" stroke="#102C3A" stroke-width="2.6" stroke-linecap="round" />
+      <path d="M 210 118 Q 214 128 208 130" fill="none" stroke="#102C3A" stroke-width="2.2" stroke-linecap="round" />
+      <path d="M 200 140 Q 210 145 220 140" fill="none" stroke="#102C3A" stroke-width="2.5" stroke-linecap="round" />
+    </g>
+  
+  </g>
+</g>
+    <text x="1140" y="570" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#102C3A">LAB_VET_FEMALE_01 (V1.0)</text>
+    <text x="1140" y="600" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#536C79">Dr. Zeynep (Veteriner Hekim) · Ön Duruş · 420×520 (1:1)</text>
+  
+</svg>

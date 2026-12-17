@@ -1,0 +1,108 @@
+import type { CharacterReferenceVaultEntry } from '../../shared/studioTypes.ts';
+
+export const USER_UPLOADED_REFERENCE_VAULT: CharacterReferenceVaultEntry[] = [
+  {
+    id: 'LAB_CAT_01',
+    labelTr: 'LAB_CAT_01 · Turuncu Tekir Kedi (Başrol)',
+    speciesTr: 'Kedi (Turuncu Tekir)',
+    roleTr: 'İlk Uygulama · Aktif Referans',
+    imagePath: '/assets/aistudio/554da636-d010-4017-ab37-d13c5c3b5434_ff9bb7f0.png',
+    hasTurnaroundAndExpressions: true,
+    hasCheckerboardBackground: false,
+    activeFirstImplementation: true,
+    lockedPendingFirstApproval: false,
+    notesTr:
+      '4 açı (ön, 3/4, yan, arka) ve 12 yüz ifadesi şeffaf RGBA model sayfasından pikselleri korunarak ayrıştırıldı.',
+  },
+  {
+    id: 'LAB_DOG_01',
+    labelTr: 'LAB_DOG_01 · Kahve-Beyaz Yavru Köpek',
+    speciesTr: 'Köpek',
+    roleTr: 'Sırada Bekleyen Referans',
+    imagePath: '/assets/aistudio/5ccf3fe3-cd77-4b79-9d09-164537894851_72bf3357.png',
+    hasTurnaroundAndExpressions: true,
+    hasCheckerboardBackground: false,
+    activeFirstImplementation: false,
+    lockedPendingFirstApproval: true,
+    notesTr:
+      '4 açı ve 12 yüz ifadesi hazır; LAB_CAT_01 animasyon ve kimlik onayı sonrası işlenecek.',
+  },
+  {
+    id: 'LAB_KITTEN_01',
+    labelTr: 'LAB_KITTEN_01 · Gri-Kahve Tekir Yavru Kedi',
+    speciesTr: 'Yavru Kedi (Gri Tekir)',
+    roleTr: 'Sırada Bekleyen Referans',
+    imagePath: '/assets/aistudio/04a046fb-8f48-494c-b4f5-ce962db18673_f5719683.png',
+    hasTurnaroundAndExpressions: true,
+    hasCheckerboardBackground: false,
+    activeFirstImplementation: false,
+    lockedPendingFirstApproval: true,
+    notesTr:
+      '4 açı ve 12 yüz ifadesi hazır; LAB_CAT_01 onayından sonra geçilecek.',
+  },
+  {
+    id: 'LAB_CAT_BLUE_01',
+    labelTr: 'LAB_CAT_BLUE_01 · Mavi Gözlü Gri Tekir Kedi',
+    speciesTr: 'Kedi (Gri Tekir · Mavi Göz)',
+    roleTr: 'Sırada Bekleyen Referans',
+    imagePath: '/assets/aistudio/3218b5bb-ba9b-4e0d-aef9-6a452cba44ef_c51fc536.png',
+    hasTurnaroundAndExpressions: true,
+    hasCheckerboardBackground: false,
+    activeFirstImplementation: false,
+    lockedPendingFirstApproval: true,
+    notesTr:
+      '4 açı ve 12 yüz ifadesi hazır; LAB_CAT_01 onayından sonra geçilecek.',
+  },
+  {
+    id: 'LAB_VET_FEMALE_01',
+    labelTr: 'LAB_VET_FEMALE_01 · Dr. Zeynep (Veteriner)',
+    speciesTr: 'İnsan (Kadın Veteriner)',
+    roleTr: 'Sırada Bekleyen Referans',
+    imagePath: '/assets/aistudio/f3d868d3-1281-4a3d-b0b7-712d9fe91dc1_111726e5.png',
+    hasTurnaroundAndExpressions: false,
+    hasCheckerboardBackground: true,
+    activeFirstImplementation: false,
+    lockedPendingFirstApproval: true,
+    notesTr:
+      'Dama tahtası arka plan maskeleme gerektirir; LAB_CAT_01 onayından sonra Sprite Editor ile işlenecek.',
+  },
+  {
+    id: 'LAB_VET_MALE_01',
+    labelTr: 'LAB_VET_MALE_01 · Erkek Veteriner Hekim',
+    speciesTr: 'İnsan (Erkek Veteriner)',
+    roleTr: 'Sırada Bekleyen Referans',
+    imagePath: '/assets/aistudio/35100144-80cc-4ec9-b1c4-bea4e4af0d28_b92a500e.png',
+    hasTurnaroundAndExpressions: false,
+    hasCheckerboardBackground: true,
+    activeFirstImplementation: false,
+    lockedPendingFirstApproval: true,
+    notesTr:
+      'Dama tahtası arka plan maskeleme gerektirir; LAB_CAT_01 onayından sonra işlenecek.',
+  },
+  {
+    id: 'LAB_OWNER_FEMALE_01',
+    labelTr: 'LAB_OWNER_FEMALE_01 · Kadın Evcil Hayvan Sahibi',
+    speciesTr: 'İnsan (Kadın Sahip)',
+    roleTr: 'Sırada Bekleyen Referans',
+    imagePath: '/assets/aistudio/5c578260-fb9c-4532-87d4-37c99d9d2583_8c3a1903.png',
+    hasTurnaroundAndExpressions: false,
+    hasCheckerboardBackground: true,
+    activeFirstImplementation: false,
+    lockedPendingFirstApproval: true,
+    notesTr:
+      'Dama tahtası arka plan maskeleme gerektirir; LAB_CAT_01 onayından sonra işlenecek.',
+  },
+  {
+    id: 'LAB_OWNER_MALE_01',
+    labelTr: 'LAB_OWNER_MALE_01 · Erkek Evcil Hayvan Sahibi',
+    speciesTr: 'İnsan (Erkek Sahip)',
+    roleTr: 'Sırada Bekleyen Referans',
+    imagePath: '/assets/aistudio/113108ce-04b7-474a-9c58-2af55fc3acf5_293d252b.png',
+    hasTurnaroundAndExpressions: false,
+    hasCheckerboardBackground: true,
+    activeFirstImplementation: false,
+    lockedPendingFirstApproval: true,
+    notesTr:
+      'Dama tahtası arka plan maskeleme gerektirir; LAB_CAT_01 onayından sonra işlenecek.',
+  },
+];

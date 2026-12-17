@@ -1,0 +1,270 @@
+{
+  "characterId": "LAB_CAT_01",
+  "sourceModule": "src/rig/catRigEngine.ts",
+  "rigArchitecture": "feline_quadruped_2bone_analytic_ik",
+  "groundY": 472,
+  "jointContinuityErrorPx": 0,
+  "bones": [
+    {
+      "id": "spine",
+      "labelTr": "Omurga (Pelvis -> Göğüs)",
+      "parentId": null,
+      "start": {
+        "x": 162,
+        "y": 382
+      },
+      "end": {
+        "x": 248,
+        "y": 286
+      },
+      "angleDeg": -48.14495746469803,
+      "length": 128.88754788574417
+    },
+    {
+      "id": "neck",
+      "labelTr": "Boyun -> Kafa Merkezi",
+      "parentId": "spine",
+      "start": {
+        "x": 256,
+        "y": 240
+      },
+      "end": {
+        "x": 297.33370261018996,
+        "y": 173.85224849979875
+      },
+      "angleDeg": -58,
+      "length": 78
+    },
+    {
+      "id": "front_upper",
+      "labelTr": "Ön Üst Kol (Humerus)",
+      "parentId": "spine",
+      "start": {
+        "x": 254,
+        "y": 298
+      },
+      "end": {
+        "x": 239.54344725383189,
+        "y": 388.8570750282952
+      },
+      "angleDeg": 99.04072401590683,
+      "length": 92
+    },
+    {
+      "id": "front_lower",
+      "labelTr": "Ön Alt Kol (Radius/Ulna)",
+      "parentId": "front_upper",
+      "start": {
+        "x": 239.54344725383189,
+        "y": 388.8570750282952
+      },
+      "end": {
+        "x": 274,
+        "y": 472
+      },
+      "angleDeg": 67.48963332301825,
+      "length": 90
+    },
+    {
+      "id": "hind_upper",
+      "labelTr": "Arka Uyluk (Femur/Tibia)",
+      "parentId": "spine",
+      "start": {
+        "x": 158,
+        "y": 356
+      },
+      "end": {
+        "x": 115.70634610670761,
+        "y": 414.2687466859756
+      },
+      "angleDeg": 125.97356021090296,
+      "length": 72
+    },
+    {
+      "id": "hind_lower",
+      "labelTr": "Arka Ayak Tarağı (Metatarsus)",
+      "parentId": "hind_upper",
+      "start": {
+        "x": 115.70634610670761,
+        "y": 414.2687466859756
+      },
+      "end": {
+        "x": 162,
+        "y": 472
+      },
+      "angleDeg": 51.27450106262478,
+      "length": 74
+    }
+  ],
+  "frontIk": {
+    "origin": {
+      "x": 254,
+      "y": 298
+    },
+    "mid": {
+      "x": 239.54344725383189,
+      "y": 388.8570750282952
+    },
+    "end": {
+      "x": 274,
+      "y": 472
+    },
+    "target": {
+      "x": 274,
+      "y": 472
+    },
+    "upperAngleDeg": 99.04072401590683,
+    "lowerAngleDeg": 67.48963332301825,
+    "clamped": false,
+    "grounded": true
+  },
+  "hindIk": {
+    "origin": {
+      "x": 158,
+      "y": 356
+    },
+    "mid": {
+      "x": 115.70634610670761,
+      "y": 414.2687466859756
+    },
+    "end": {
+      "x": 162,
+      "y": 472
+    },
+    "target": {
+      "x": 162,
+      "y": 472
+    },
+    "upperAngleDeg": 125.97356021090296,
+    "lowerAngleDeg": 51.27450106262478,
+    "clamped": false,
+    "grounded": true
+  },
+  "tailPoints": [
+    {
+      "x": 120,
+      "y": 404
+    },
+    {
+      "x": 88.46938961482188,
+      "y": 386.62701497329556
+    },
+    {
+      "x": 63.67403113324248,
+      "y": 360.5273943291182
+    },
+    {
+      "x": 43.2828721971551,
+      "y": 330.8592188334254
+    },
+    {
+      "x": 24.147818402547152,
+      "y": 300.36578156772083
+    },
+    {
+      "x": 9.133692320381012,
+      "y": 267.6461235929067
+    }
+  ],
+  "headCenter": {
+    "x": 297.33370261018996,
+    "y": 173.85224849979875
+  },
+  "neckPivot": {
+    "x": 256,
+    "y": 240
+  },
+  "earLeftPivot": {
+    "x": 261.33370261018996,
+    "y": 129.85224849979875
+  },
+  "earRightPivot": {
+    "x": 287.33370261018996,
+    "y": 125.85224849979875
+  },
+  "otherCharactersRigStatus": {
+    "LAB_OWNER_FEMALE_01": "YOK — Mevcut kod tabanında henüz rig dosyası oluşturulmamıştır.",
+    "LAB_VET_FEMALE_01": "YOK — Mevcut kod tabanında henüz rig dosyası oluşturulmamıştır.",
+    "LAB_DOG_01": "YOK — Aşama 2 öncesi rig üretilmedi.",
+    "LAB_KITTEN_01": "YOK — Aşama 2 öncesi rig üretilmedi.",
+    "LAB_PUPPY_01": "YOK — Aşama 2 öncesi rig üretilmedi."
+  },
+  "spriteAtlasStatus": {
+    "v1CharactersAtlasExists": false,
+    "noteTr": "Mevcut V1 karakterler tek parça katmanlı SVG (<g id=\"layer_*\">) olarak kodlanmıştır; ayrı V1 sprite atlas PNG/JSON dosyası yoktur. Yalnızca V1.2 LAB_CAT_01 için Hibrit 8-parçalı Sprite Atlas önizleme haritası mevcuttur.",
+    "v12HybridAtlasRegions": [
+      {
+        "partId": "head",
+        "labelTr": "Kafa (Head)",
+        "x": 24,
+        "y": 20,
+        "w": 180,
+        "h": 170,
+        "blendMode": "normal (seamless neck feather)"
+      },
+      {
+        "partId": "ears",
+        "labelTr": "Kulaklar (Ears)",
+        "x": 224,
+        "y": 20,
+        "w": 120,
+        "h": 110,
+        "blendMode": "normal (alpha overlap)"
+      },
+      {
+        "partId": "face_overlay",
+        "labelTr": "Yüz & Gözler (Facial Acting)",
+        "x": 224,
+        "y": 140,
+        "w": 150,
+        "h": 90,
+        "blendMode": "alpha mask + eyelid clip"
+      },
+      {
+        "partId": "torso",
+        "labelTr": "Gövde (Torso)",
+        "x": 24,
+        "y": 206,
+        "w": 170,
+        "h": 210,
+        "blendMode": "normal"
+      },
+      {
+        "partId": "chest_ruff",
+        "labelTr": "Göğüs Kürkü & Tasma",
+        "x": 210,
+        "y": 242,
+        "w": 110,
+        "h": 115,
+        "blendMode": "layered alpha tuft"
+      },
+      {
+        "partId": "front_legs",
+        "labelTr": "Ön Bacaklar (Deltoid Blend)",
+        "x": 340,
+        "y": 206,
+        "w": 110,
+        "h": 200,
+        "blendMode": "seamless shoulder blend"
+      },
+      {
+        "partId": "hind_legs",
+        "labelTr": "Arka Bacaklar (Hock + Pati)",
+        "x": 468,
+        "y": 206,
+        "w": 120,
+        "h": 200,
+        "blendMode": "hip alpha blend"
+      },
+      {
+        "partId": "tail",
+        "labelTr": "Esnek Kuyruk (S-Curve)",
+        "x": 392,
+        "y": 20,
+        "w": 196,
+        "h": 170,
+        "blendMode": "posterior depth alpha"
+      }
+    ]
+  }
+}

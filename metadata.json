@@ -1,0 +1,6 @@
+{
+  "name": "VetShort Lab",
+  "description": "Sıfır maliyetli, yapay zekâ destekli Premium 2D veteriner hekimliği ve evcil hayvan davranışı YouTube Shorts animasyon stüdyosu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

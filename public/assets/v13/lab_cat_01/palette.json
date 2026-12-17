@@ -1,0 +1,44 @@
+[
+  {
+    "id": "coat_orange",
+    "nameTr": "Ana Turuncu Kürk",
+    "hex": "#FD9A32",
+    "usageTr": "Baş, sırt, yan gövde ve kuyruk ana kürk dolgusu"
+  },
+  {
+    "id": "tabby_stripe",
+    "nameTr": "Kehribar Tekir Şerit",
+    "hex": "#D35F17",
+    "usageTr": "Alın M-işareti, yanak, gövde ve kuyruk şeritleri"
+  },
+  {
+    "id": "cream_fur",
+    "nameTr": "Krem Göğüs & Pati",
+    "hex": "#FDE7CC",
+    "usageTr": "Ağız çevresi, göğüs kürkü, pati uçları ve kuyruk ucu"
+  },
+  {
+    "id": "iris_green",
+    "nameTr": "Zümrüt Yeşili İris",
+    "hex": "#679512",
+    "usageTr": "Göz irisi ve canlı odak vurgusu"
+  },
+  {
+    "id": "collar_red",
+    "nameTr": "Kırmızı Tasma",
+    "hex": "#B62E2C",
+    "usageTr": "Boyun tasması ana rengi"
+  },
+  {
+    "id": "tag_gold",
+    "nameTr": "Altın Pati Madalyon",
+    "hex": "#FDB55F",
+    "usageTr": "Tasma pati madalyonu"
+  },
+  {
+    "id": "ink_outline",
+    "nameTr": "Koyu Kahve Kontur",
+    "hex": "#0B0703",
+    "usageTr": "El çizimi dış ve iç kontur çizgileri"
+  }
+]

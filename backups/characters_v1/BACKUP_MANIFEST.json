@@ -1,0 +1,18 @@
+{
+  "backedUpAt": "2026-12-16T06:00:34.826Z",
+  "reason": "VETSHORT LAB V1.2 — Pre-Overhaul V1 Character Backup",
+  "files": [
+    {
+      "source": "src/characters/labCat01.ts",
+      "backupPath": "backups/characters_v1/labCat01.ts.bak",
+      "bytes": 49913,
+      "sha256": "a0867edf7dace0b9af10254ea5a49cc5822ff5833705f5c167d37bb3497997ec"
+    },
+    {
+      "source": "src/characters/characterLibrary.ts",
+      "backupPath": "backups/characters_v1/characterLibrary.ts.bak",
+      "bytes": 24959,
+      "sha256": "8eabac4b7229465d1c4ea8cc46499a10897a72c2249cd68a37c06551be8f6062"
+    }
+  ]
+}

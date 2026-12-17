@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520" width="420" height="520" role="img" aria-label="LAB_CAT_01 Rigged Side View">
+  <defs>
+    <linearGradient id="rigCoat" x1="0%" y1="0%" x2="20%" y2="100%">
+      <stop offset="0%" stop-color="#F6D77A" stop-opacity="0.42" />
+      <stop offset="30%" stop-color="#EBA65A" />
+      <stop offset="100%" stop-color="#EBA65A" />
+    </linearGradient>
+    <linearGradient id="rigCream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#F5EFE3" />
+      <stop offset="100%" stop-color="#F5EFE3" />
+    </linearGradient>
+    <radialGradient id="rigIris" cx="45%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#167D83" />
+      <stop offset="70%" stop-color="#167D83" />
+      <stop offset="100%" stop-color="#F6D77A" />
+    </radialGradient>
+    <clipPath id="rigEyeClipSide">
+      <path d="M -17,0 C -11,-16 12,-15 17,0 C 11,14 -11,14 -17,0 Z" />
+    </clipPath>
+  </defs>
+
+  <g id="layer_ground_plane">
+    <line x1="20" y1="478" x2="400" y2="478" stroke="#536C79" stroke-width="1.5" opacity="0.55" />
+    <line x1="20.0" y1="478" x2="14.0" y2="486" stroke="#536C79" stroke-width="1.6" opacity="0.48" /><line x1="68.0" y1="478" x2="62.0" y2="486" stroke="#536C79" stroke-width="1.6" opacity="0.48" /><line x1="116.0" y1="478" x2="110.0" y2="486" stroke="#536C79" stroke-width="1.6" opacity="0.48" /><line x1="164.0" y1="478" x2="158.0" y2="486" stroke="#536C79" stroke-width="1.6" opacity="0.48" /><line x1="212.0" y1="478" x2="206.0" y2="486" stroke="#536C79" stroke-width="1.6" opacity="0.48" /><line x1="260.0" y1="478" x2="254.0" y2="486" stroke="#536C79" stroke-width="1.6" opacity="0.48" /><line x1="308.0" y1="478" x2="302.0" y2="486" stroke="#536C79" stroke-width="1.6" opacity="0.48" /><line x1="356.0" y1="478" x2="350.0" y2="486" stroke="#536C79" stroke-width="1.6" opacity="0.48" /><line x1="404.0" y1="478" x2="398.0" y2="486" stroke="#536C79" stroke-width="1.6" opacity="0.48" />
+    <ellipse cx="218.0" cy="479" rx="112.0" ry="13" fill="#536C79" opacity="0.18" />
+  </g>
+
+  
+    <g id="rig_tail_chain">
+      <path d="M 120.0,404.0 C 88.5,386.6 63.7,360.5 43.3,330.9 S 24.1,300.4 9.1,267.6" fill="none" stroke="#102C3A" stroke-width="29" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 120.0,404.0 C 88.5,386.6 63.7,360.5 43.3,330.9 S 24.1,300.4 9.1,267.6" fill="none" stroke="#EBA65A" stroke-width="21.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 120.0,404.0 C 88.5,386.6 63.7,360.5 43.3,330.9 S 24.1,300.4 9.1,267.6" fill="none" stroke="#D95B55" stroke-width="21.5" stroke-dasharray="7 16" stroke-linecap="butt" opacity="0.44" />
+      <path d="M 24.1,300.4 L 9.1,267.6" fill="none" stroke="#F5EFE3" stroke-width="20" stroke-linecap="round" />
+    </g>
+
+  <g id="rig_far_hind_leg_ik" opacity="0.88">
+          
+    <g>
+      <line x1="172.0" y1="358.0" x2="124.2" y2="411.9" stroke="#102C3A" stroke-width="34.2" stroke-linecap="round" />
+      <line x1="172.0" y1="358.0" x2="124.2" y2="411.9" stroke="#EBA65A" stroke-width="27" stroke-linecap="round" />
+      <line x1="176.4" y1="361.9" x2="128.7" y2="415.8" stroke="#536C79" stroke-width="9.4" stroke-linecap="round" opacity="0.22" />
+    </g>
+          
+    <g>
+      <line x1="124.2" y1="411.9" x2="170.0" y2="470.0" stroke="#102C3A" stroke-width="26.2" stroke-linecap="round" />
+      <line x1="124.2" y1="411.9" x2="170.0" y2="470.0" stroke="#EBA65A" stroke-width="19" stroke-linecap="round" />
+      <line x1="127.5" y1="409.3" x2="173.3" y2="467.4" stroke="#536C79" stroke-width="6.6" stroke-linecap="round" opacity="0.22" />
+    </g>
+          <g transform="translate(170.0, 470.0) rotate(-13.4)">
+            <path d="M -14,-12 C -17,2 -12,10 8,10 C 22,10 25,1 16,-9 C 9,-16 -7,-16 -14,-12 Z" fill="url(#rigCream)" stroke="#102C3A" stroke-width="2.9" />
+          </g>
+        </g>
+
+  <g id="rig_far_foreleg_ik" opacity="0.9">
+          
+    <g>
+      <line x1="238.0" y1="300.0" x2="211.0" y2="388.0" stroke="#102C3A" stroke-width="30.2" stroke-linecap="round" />
+      <line x1="238.0" y1="300.0" x2="211.0" y2="388.0" stroke="#EBA65A" stroke-width="23" stroke-linecap="round" />
+      <line x1="242.8" y1="301.5" x2="215.8" y2="389.4" stroke="#536C79" stroke-width="8.0" stroke-linecap="round" opacity="0.22" />
+    </g>
+          
+    <g>
+      <line x1="211.0" y1="388.0" x2="248.0" y2="470.0" stroke="#102C3A" stroke-width="25.2" stroke-linecap="round" />
+      <line x1="211.0" y1="388.0" x2="248.0" y2="470.0" stroke="#EBA65A" stroke-width="18" stroke-linecap="round" />
+      <line x1="214.6" y1="386.3" x2="251.6" y2="468.4" stroke="#536C79" stroke-width="6.3" stroke-linecap="round" opacity="0.22" />
+    </g>
+          <g transform="translate(248.0, 470.0) rotate(-9.7)">
+            <path d="M -12,-12 C -14,2 -9,10 10,10 C 24,10 27,1 17,-9 C 10,-16 -5,-16 -12,-12 Z" fill="url(#rigCream)" stroke="#102C3A" stroke-width="2.9" />
+          </g>
+        </g>
+
+  <g id="rig_torso_spine" transform="translate(162, 382) scale(1.000, 1.000) translate(-162, -382)">
+    <path d="M 230.0,242.0 Q 181.0,322.0 118.0,386.0 C 110.0,440.0 168.0,450.0 210.0,434.0 C 276.0,368.0 282.0,294.0 272.0,250.0 Z" fill="url(#rigCoat)" stroke="#102C3A" stroke-width="3.8" stroke-linejoin="round" />
+    <path d="M 222.0,292.0 Q 207.0,356.0 154.0,408.0" fill="none" stroke="#D95B55" stroke-width="7.5" stroke-linecap="round" opacity="0.42" />
+    <path d="M 260.0,246.0 C 286.0,278.0 282.0,324.0 262.0,342.0 L 244.0,330.0 C 242.0,298.0 244.0,262.0 260.0,246.0 Z" fill="url(#rigCream)" stroke="#102C3A" stroke-width="3.1" stroke-linejoin="round" />
+    <path d="M 244.0,252.0 C 258.0,264.0 272.0,262.0 278.0,250.0" fill="none" stroke="#167D83" stroke-width="5" stroke-linecap="round" />
+    <circle cx="272.0" cy="266.0" r="6" fill="#F6D77A" stroke="#102C3A" stroke-width="2.3" />
+  </g>
+
+  <g id="rig_hind_leg_ik">
+    <circle cx="158.0" cy="356.0" r="28" fill="url(#rigCoat)" stroke="#102C3A" stroke-width="3.6" />
+    
+    <g>
+      <line x1="158.0" y1="356.0" x2="115.7" y2="414.3" stroke="#102C3A" stroke-width="39.2" stroke-linecap="round" />
+      <line x1="158.0" y1="356.0" x2="115.7" y2="414.3" stroke="#EBA65A" stroke-width="32" stroke-linecap="round" />
+      <line x1="163.7" y1="360.1" x2="121.4" y2="418.4" stroke="#536C79" stroke-width="11.2" stroke-linecap="round" opacity="0.22" />
+    </g>
+    
+    <g>
+      <line x1="115.7" y1="414.3" x2="162.0" y2="472.0" stroke="#102C3A" stroke-width="29.2" stroke-linecap="round" />
+      <line x1="115.7" y1="414.3" x2="162.0" y2="472.0" stroke="#EBA65A" stroke-width="22" stroke-linecap="round" />
+      <line x1="119.5" y1="411.2" x2="165.8" y2="469.0" stroke="#536C79" stroke-width="7.7" stroke-linecap="round" opacity="0.22" />
+    </g>
+    <g transform="translate(162.0, 472.0) rotate(-13.6)">
+      <path d="M -16,-14 C -20,2 -14,12 10,12 C 26,12 30,2 20,-10 C 12,-18 -8,-18 -16,-14 Z" fill="url(#rigCream)" stroke="#102C3A" stroke-width="3.2" />
+      <path d="M 10,4 L 12,11" stroke="#102C3A" stroke-width="2.1" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <g id="rig_front_leg_ik">
+    
+    <g>
+      <line x1="254.0" y1="298.0" x2="239.5" y2="388.9" stroke="#102C3A" stroke-width="33.2" stroke-linecap="round" />
+      <line x1="254.0" y1="298.0" x2="239.5" y2="388.9" stroke="#EBA65A" stroke-width="26" stroke-linecap="round" />
+      <line x1="259.6" y1="298.9" x2="245.2" y2="389.8" stroke="#536C79" stroke-width="9.1" stroke-linecap="round" opacity="0.22" />
+    </g>
+    
+    <g>
+      <line x1="239.5" y1="388.9" x2="274.0" y2="472.0" stroke="#102C3A" stroke-width="28.2" stroke-linecap="round" />
+      <line x1="239.5" y1="388.9" x2="274.0" y2="472.0" stroke="#EBA65A" stroke-width="21" stroke-linecap="round" />
+      <line x1="243.8" y1="387.1" x2="278.3" y2="470.2" stroke="#536C79" stroke-width="7.3" stroke-linecap="round" opacity="0.22" />
+    </g>
+    <g transform="translate(274.0, 472.0) rotate(-10.1)">
+      <path d="M -13,-14 C -15,2 -10,12 12,12 C 28,12 32,1 20,-10 C 12,-18 -6,-18 -13,-14 Z" fill="url(#rigCream)" stroke="#102C3A" stroke-width="3.2" />
+      <path d="M 11,4 L 13,11 M 20,2 L 22,9" stroke="#102C3A" stroke-width="2.1" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <g id="rig_head_group" transform="translate(297.3, 173.9) rotate(0.0)">
+    <!-- Far Ear -->
+    <g transform="translate(-8, -46) rotate(0.0)">
+      <path d="M -8,8 C -6,-26 4,-54 18,-62 C 26,-48 28,-20 20,8 Z" fill="url(#rigCoat)" stroke="#102C3A" stroke-width="3.4" />
+    </g>
+    <!-- Near Ear -->
+    <g transform="translate(-38, -46) rotate(0.0)">
+      <path d="M -22,12 C -26,-24 -22,-60 -4,-70 C 14,-56 26,-22 24,6 Z" fill="url(#rigCoat)" stroke="#102C3A" stroke-width="3.8" stroke-linejoin="round" />
+      <path d="M -10,0 C -12,-22 -8,-44 0,-52 C 10,-40 16,-18 14,0 Z" fill="#D95B55" opacity="0.6" />
+      <path d="M -4,-2 Q -8,-14 2,-22 Q 8,-12 8,-2 Z" fill="#F5EFE3" />
+    </g>
+
+    <!-- Head Skull -->
+    <path d="M -14,-66 C -48,-66 -76,-46 -82,-12 C -88,16 -78,46 -56,62 C -38,74 -4,72 20,62 C 42,60 56,50 58,34 C 62,20 52,10 40,2 C 36,-22 26,-44 8,-56 C 0,-62 -6,-66 -14,-66 Z" fill="url(#rigCoat)" stroke="#102C3A" stroke-width="4" stroke-linejoin="round" />
+    <path d="M -64,-6 C -48,-2 -34,4 -24,10 M -68,12 C -52,14 -38,20 -28,26" fill="none" stroke="#D95B55" stroke-width="5.2" stroke-linecap="round" opacity="0.44" />
+    <path d="M 12,28 C 8,46 20,60 38,60 C 54,58 60,44 56,30 C 52,18 34,16 12,28 Z" fill="url(#rigCream)" />
+
+    <!-- Facial Eye Rig -->
+    <g transform="translate(16, 1)">
+            <path d="M -17,0 C -11,-16 12,-15 17,0 C 11,14 -11,14 -17,0 Z" fill="#FFFFFF" />
+            <g clip-path="url(#rigEyeClipSide)">
+              <ellipse cx="4.7" cy="0.0" rx="12.5" ry="14" fill="url(#rigIris)" />
+              <ellipse cx="6.7" cy="0.0" rx="6.4" ry="12.2" fill="#102C3A" />
+              <circle cx="1.4" cy="-5.0" r="3.4" fill="#FFFFFF" />
+              <path d="M -22,-22 L 22,-22 L 22,-13.9 Q 0,-9.9 -22,-13.9 Z" fill="#EBA65A" />
+                     <path d="M -20,-13.9 Q 0,-9.9 20,-13.9" fill="none" stroke="#102C3A" stroke-width="3" stroke-linecap="round" />
+              <path d="M -22,22 L 22,22 L 22,14.2 Q 0,9.2 -22,14.2 Z" fill="#EBA65A" />
+            </g>
+            <path d="M -17,0 C -11,-16 12,-15 17,0 C 11,14 -11,14 -17,0 Z" fill="none" stroke="#102C3A" stroke-width="3.4" />
+            <g transform="translate(0, -21) rotate(0.0)">
+              <path d="M -12,2 Q 0,-5 12,2" fill="none" stroke="#102C3A" stroke-width="2.7" stroke-linecap="round" opacity="0.88" />
+            </g>
+          </g>
+
+    <!-- Nose & Mouth -->
+    <path d="M 50,20 C 56,20 61,25 58,32 C 54,35 46,33 46,26 C 46,22 48,20 50,20 Z" fill="#D95B55" stroke="#102C3A" stroke-width="2.5" />
+    <path d="M 54,38 C 48,46 36,50 26,46" fill="none" stroke="#102C3A" stroke-width="2.7" stroke-linecap="round" />
+    
+
+    <!-- Whiskers -->
+    <g stroke-linecap="round" fill="none">
+      <path d="M 40,32 Q 68,26 92,28.0" stroke="#FFFFFF" stroke-width="3" />
+      <path d="M 40,32 Q 68,26 92,28.0" stroke="#102C3A" stroke-width="1.2" opacity="0.6" />
+      <path d="M 38,39 Q 66,38 90,44.0" stroke="#FFFFFF" stroke-width="3" />
+      <path d="M 38,39 Q 66,38 90,44.0" stroke="#102C3A" stroke-width="1.2" opacity="0.6" />
+    </g>
+  </g>
+
+  
+    <g id="rig_debug_overlay">
+      <line x1="162.0" y1="382.0" x2="248.0" y2="286.0" stroke="#167D83" stroke-width="2.4" stroke-dasharray="4 3" />
+         <circle cx="162.0" cy="382.0" r="4.5" fill="#FFFFFF" stroke="#167D83" stroke-width="2" />
+         <circle cx="248.0" cy="286.0" r="4.5" fill="#FFFFFF" stroke="#167D83" stroke-width="2" /><line x1="256.0" y1="240.0" x2="297.3" y2="173.9" stroke="#167D83" stroke-width="2.4" stroke-dasharray="4 3" />
+         <circle cx="256.0" cy="240.0" r="4.5" fill="#FFFFFF" stroke="#167D83" stroke-width="2" />
+         <circle cx="297.3" cy="173.9" r="4.5" fill="#FFFFFF" stroke="#167D83" stroke-width="2" /><line x1="254.0" y1="298.0" x2="239.5" y2="388.9" stroke="#167D83" stroke-width="2.4" stroke-dasharray="4 3" />
+         <circle cx="254.0" cy="298.0" r="4.5" fill="#FFFFFF" stroke="#167D83" stroke-width="2" />
+         <circle cx="239.5" cy="388.9" r="4.5" fill="#FFFFFF" stroke="#167D83" stroke-width="2" /><line x1="239.5" y1="388.9" x2="274.0" y2="472.0" stroke="#167D83" stroke-width="2.4" stroke-dasharray="4 3" />
+         <circle cx="239.5" cy="388.9" r="4.5" fill="#FFFFFF" stroke="#167D83" stroke-width="2" />
+         <circle cx="274.0" cy="472.0" r="4.5" fill="#FFFFFF" stroke="#167D83" stroke-width="2" /><line x1="158.0" y1="356.0" x2="115.7" y2="414.3" stroke="#167D83" stroke-width="2.4" stroke-dasharray="4 3" />
+         <circle cx="158.0" cy="356.0" r="4.5" fill="#FFFFFF" stroke="#167D83" stroke-width="2" />
+         <circle cx="115.7" cy="414.3" r="4.5" fill="#FFFFFF" stroke="#167D83" stroke-width="2" /><line x1="115.7" y1="414.3" x2="162.0" y2="472.0" stroke="#167D83" stroke-width="2.4" stroke-dasharray="4 3" />
+         <circle cx="115.7" cy="414.3" r="4.5" fill="#FFFFFF" stroke="#167D83" stroke-width="2" />
+         <circle cx="162.0" cy="472.0" r="4.5" fill="#FFFFFF" stroke="#167D83" stroke-width="2" />
+      <line x1="120.0" y1="404.0" x2="88.5" y2="386.6" stroke="#F6D77A" stroke-width="2" />
+              <circle cx="88.5" cy="386.6" r="3.5" fill="#F6D77A" stroke="#102C3A" stroke-width="1.5" /><line x1="88.5" y1="386.6" x2="63.7" y2="360.5" stroke="#F6D77A" stroke-width="2" />
+              <circle cx="63.7" cy="360.5" r="3.5" fill="#F6D77A" stroke="#102C3A" stroke-width="1.5" /><line x1="63.7" y1="360.5" x2="43.3" y2="330.9" stroke="#F6D77A" stroke-width="2" />
+              <circle cx="43.3" cy="330.9" r="3.5" fill="#F6D77A" stroke="#102C3A" stroke-width="1.5" /><line x1="43.3" y1="330.9" x2="24.1" y2="300.4" stroke="#F6D77A" stroke-width="2" />
+              <circle cx="24.1" cy="300.4" r="3.5" fill="#F6D77A" stroke="#102C3A" stroke-width="1.5" /><line x1="24.1" y1="300.4" x2="9.1" y2="267.6" stroke="#F6D77A" stroke-width="2" />
+              <circle cx="9.1" cy="267.6" r="3.5" fill="#F6D77A" stroke="#102C3A" stroke-width="1.5" />
+      <circle cx="274.0" cy="472.0" r="8" fill="#D95B55" fill-opacity="0.25" stroke="#D95B55" stroke-width="2.2" />
+      <circle cx="162.0" cy="472.0" r="8" fill="#167D83" fill-opacity="0.25" stroke="#167D83" stroke-width="2.2" />
+    </g>
+</svg>

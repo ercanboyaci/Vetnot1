@@ -1,0 +1,3248 @@
+{
+  "characterId": "LAB_CAT_01",
+  "motionId": "walk",
+  "fps": 30,
+  "totalFrames": 60,
+  "frames": [
+    {
+      "frame": 0,
+      "timeSec": 0,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 278.32602653175064,
+          "y": 339.6761995031279
+        },
+        "mid": {
+          "x": 195.85934813763686,
+          "y": 380.4591242957639
+        },
+        "end": {
+          "x": 245.5383203125,
+          "y": 455.5057746117452
+        },
+        "target": {
+          "x": 245.5383203125,
+          "y": 455.5057746117452
+        },
+        "upperAngleDeg": 153.68584466116639,
+        "lowerAngleDeg": 56.49645490747251,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 365.35
+        },
+        "mid": {
+          "x": 102.97736024228143,
+          "y": 411.7882290154602
+        },
+        "end": {
+          "x": 145.99529411764706,
+          "y": 472
+        },
+        "target": {
+          "x": 145.99529411764706,
+          "y": 472
+        },
+        "upperAngleDeg": 139.83616870460366,
+        "lowerAngleDeg": 54.45632035985224,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 1,
+      "timeSec": 0.0333,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 279.2740215534354,
+          "y": 341.28568443791323
+        },
+        "mid": {
+          "x": 195.91740916066829,
+          "y": 380.2173575383849
+        },
+        "end": {
+          "x": 252.8510373263889,
+          "y": 449.92074328030895
+        },
+        "target": {
+          "x": 252.8510373263889,
+          "y": 449.92074328030895
+        },
+        "upperAngleDeg": 154.9650920090181,
+        "lowerAngleDeg": 50.75809826528421,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 366.3709089741203
+        },
+        "mid": {
+          "x": 101.38966566512929,
+          "y": 410.8598968980342
+        },
+        "end": {
+          "x": 143.07764705882352,
+          "y": 472
+        },
+        "target": {
+          "x": 143.07764705882352,
+          "y": 472
+        },
+        "upperAngleDeg": 141.83686680179636,
+        "lowerAngleDeg": 55.71213308008946,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 2,
+      "timeSec": 0.0667,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 280.1301595075404,
+          "y": 342.75732374883376
+        },
+        "mid": {
+          "x": 197.57563076844536,
+          "y": 383.3621237688552
+        },
+        "end": {
+          "x": 261.5361501736111,
+          "y": 446.6791985387893
+        },
+        "target": {
+          "x": 261.5361501736111,
+          "y": 446.6791985387893
+        },
+        "upperAngleDeg": 153.809535354153,
+        "lowerAngleDeg": 44.710346914399516,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.2152935119483
+        },
+        "mid": {
+          "x": 99.98445379771616,
+          "y": 409.855607756225
+        },
+        "end": {
+          "x": 140.16,
+          "y": 472
+        },
+        "target": {
+          "x": 140.16,
+          "y": 472
+        },
+        "upperAngleDeg": 143.68482673538142,
+        "lowerAngleDeg": 57.11785415073636,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 3,
+      "timeSec": 0.1,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 280.81518513387016,
+          "y": 343.9580450503603
+        },
+        "mid": {
+          "x": 200.85917215370603,
+          "y": 389.4666814649555
+        },
+        "end": {
+          "x": 270.78636718750005,
+          "y": 446.1251971065229
+        },
+        "target": {
+          "x": 270.78636718750005,
+          "y": 446.1251971065229
+        },
+        "upperAngleDeg": 150.35272704359915,
+        "lowerAngleDeg": 39.01612359871705,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.73715185590083
+        },
+        "mid": {
+          "x": 98.82517672408053,
+          "y": 408.75349360237675
+        },
+        "end": {
+          "x": 137.24235294117648,
+          "y": 472
+        },
+        "target": {
+          "x": 137.24235294117648,
+          "y": 472
+        },
+        "upperAngleDeg": 145.27268442855993,
+        "lowerAngleDeg": 58.72467852076214,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 4,
+      "timeSec": 0.1333,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 281.27246849340446,
+          "y": 344.78992355315677
+        },
+        "mid": {
+          "x": 205.69035261170148,
+          "y": 397.24317663478007
+        },
+        "end": {
+          "x": 279.7943967013889,
+          "y": 448.3175405520494
+        },
+        "target": {
+          "x": 279.7943967013889,
+          "y": 448.3175405520494
+        },
+        "upperAngleDeg": 145.23972822628733,
+        "lowerAngleDeg": 34.575584689175116,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.84624995737437
+        },
+        "mid": {
+          "x": 97.94368370391203,
+          "y": 407.56071675404985
+        },
+        "end": {
+          "x": 134.32470588235293,
+          "y": 472
+        },
+        "target": {
+          "x": 134.32470588235293,
+          "y": 472
+        },
+        "upperAngleDeg": 146.52385046127523,
+        "lowerAngleDeg": 60.551869248629636,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 5,
+      "timeSec": 0.1667,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 281.476048961819,
+          "y": 345.2032208932924
+        },
+        "mid": {
+          "x": 211.60367409202985,
+          "y": 405.051790049586
+        },
+        "end": {
+          "x": 287.75294704861113,
+          "y": 453.02353410985626
+        },
+        "target": {
+          "x": 287.75294704861113,
+          "y": 453.02353410985626
+        },
+        "upperAngleDeg": 139.418582964056,
+        "lowerAngleDeg": 32.209689984778805,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.52372376349894
+        },
+        "mid": {
+          "x": 97.33911894524013,
+          "y": 406.3084824924156
+        },
+        "end": {
+          "x": 131.4070588235294,
+          "y": 472
+        },
+        "target": {
+          "x": 131.4070588235294,
+          "y": 472
+        },
+        "upperAngleDeg": 147.40636424535222,
+        "lowerAngleDeg": 62.58852617573423,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 6,
+      "timeSec": 0.2,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 281.4335374064592,
+          "y": 345.20162481437626
+        },
+        "mid": {
+          "x": 217.79086303058403,
+          "y": 411.63663063424747
+        },
+        "end": {
+          "x": 293.8547265625,
+          "y": 459.74368484252403
+        },
+        "target": {
+          "x": 293.8547265625,
+          "y": 459.74368484252403
+        },
+        "upperAngleDeg": 133.7702406891465,
+        "lowerAngleDeg": 32.31155633538102,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 366.8253409832541
+        },
+        "mid": {
+          "x": 95.39917022171892,
+          "y": 402.39409287407364
+        },
+        "end": {
+          "x": 130.9084375,
+          "y": 467.31783227161293
+        },
+        "target": {
+          "x": 130.9084375,
+          "y": 467.31783227161293
+        },
+        "upperAngleDeg": 150.39548102815758,
+        "lowerAngleDeg": 61.32407013687465,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 7,
+      "timeSec": 0.2333,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 281.1831786302341,
+          "y": 344.83862720674756
+        },
+        "mid": {
+          "x": 223.38051459760692,
+          "y": 416.4127288827814
+        },
+        "end": {
+          "x": 297.2924435763889,
+          "y": 467.7647176917407
+        },
+        "target": {
+          "x": 297.2924435763889,
+          "y": 467.7647176917407
+        },
+        "upperAngleDeg": 128.92406143366102,
+        "lowerAngleDeg": 34.79051711299986,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 365.87185834395257
+        },
+        "mid": {
+          "x": 93.73569221587562,
+          "y": 398.3387452447216
+        },
+        "end": {
+          "x": 134.6488888888889,
+          "y": 460
+        },
+        "target": {
+          "x": 134.6488888888889,
+          "y": 460
+        },
+        "upperAngleDeg": 153.19669771867268,
+        "lowerAngleDeg": 56.435110517535584,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 8,
+      "timeSec": 0.2667,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 280.7855704270164,
+          "y": 344.205669788675
+        },
+        "mid": {
+          "x": 224.86336288373838,
+          "y": 417.2584363583713
+        },
+        "end": {
+          "x": 296.30117647058825,
+          "y": 472
+        },
+        "target": {
+          "x": 296.30117647058825,
+          "y": 472
+        },
+        "upperAngleDeg": 127.43421171405808,
+        "lowerAngleDeg": 37.46232285510618,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 364.8281416560474
+        },
+        "mid": {
+          "x": 93.62883394081364,
+          "y": 397.08264491033196
+        },
+        "end": {
+          "x": 140.9726736111111,
+          "y": 453.95584462050454
+        },
+        "target": {
+          "x": 140.9726736111111,
+          "y": 453.95584462050454
+        },
+        "upperAngleDeg": 153.3858939825097,
+        "lowerAngleDeg": 50.224462830915215,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 9,
+      "timeSec": 0.3,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 280.311667245944,
+          "y": 343.4143264049159
+        },
+        "mid": {
+          "x": 223.25812536075284,
+          "y": 415.58698991648885
+        },
+        "end": {
+          "x": 293.3835294117647,
+          "y": 472
+        },
+        "target": {
+          "x": 293.3835294117647,
+          "y": 472
+        },
+        "upperAngleDeg": 128.3268841855516,
+        "lowerAngleDeg": 38.81525024102726,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 363.8746590167459
+        },
+        "mid": {
+          "x": 95.20145869765747,
+          "y": 399.0931656616617
+        },
+        "end": {
+          "x": 149.07250000000002,
+          "y": 449.82689121972913
+        },
+        "target": {
+          "x": 149.07250000000002,
+          "y": 449.82689121972913
+        },
+        "upperAngleDeg": 150.7155388088197,
+        "lowerAngleDeg": 43.28209471180018,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 10,
+      "timeSec": 0.3333,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 279.82948961924524,
+          "y": 342.575989146766
+        },
+        "mid": {
+          "x": 221.72631372495744,
+          "y": 413.90635400632254
+        },
+        "end": {
+          "x": 290.46588235294115,
+          "y": 472
+        },
+        "target": {
+          "x": 290.46588235294115,
+          "y": 472
+        },
+        "upperAngleDeg": 129.16503411147966,
+        "lowerAngleDeg": 40.20204550842355,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 363.17627623650105
+        },
+        "mid": {
+          "x": 98.68687205044432,
+          "y": 403.9923619483823
+        },
+        "end": {
+          "x": 158.14107638888888,
+          "y": 448.05138584227353
+        },
+        "target": {
+          "x": 158.14107638888888,
+          "y": 448.05138584227353
+        },
+        "upperAngleDeg": 145.46635500115303,
+        "lowerAngleDeg": 36.54059725356979,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 11,
+      "timeSec": 0.3667,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 279.3922198280934,
+          "y": 341.7829861574161
+        },
+        "mid": {
+          "x": 220.24407454850305,
+          "y": 412.249268236042
+        },
+        "end": {
+          "x": 287.54823529411766,
+          "y": 472
+        },
+        "target": {
+          "x": 287.54823529411766,
+          "y": 472
+        },
+        "upperAngleDeg": 130.00950050682746,
+        "lowerAngleDeg": 41.59776328697951,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 362.8537500426256
+        },
+        "mid": {
+          "x": 104.04633346029144,
+          "y": 410.5297593861302
+        },
+        "end": {
+          "x": 167.37111111111113,
+          "y": 448.81778016906236
+        },
+        "target": {
+          "x": 167.37111111111113,
+          "y": 448.81778016906236
+        },
+        "upperAngleDeg": 138.5346648891269,
+        "lowerAngleDeg": 31.158390395446453,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 12,
+      "timeSec": 0.4,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 279.0300251247334,
+          "y": 341.0946703754186
+        },
+        "mid": {
+          "x": 218.79537817956836,
+          "y": 410.63449570875775
+        },
+        "end": {
+          "x": 284.6305882352941,
+          "y": 472
+        },
+        "target": {
+          "x": 284.6305882352941,
+          "y": 472
+        },
+        "upperAngleDeg": 130.8987575740776,
+        "lowerAngleDeg": 42.98751169895889,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 362.96284814409915
+        },
+        "mid": {
+          "x": 110.66431855276772,
+          "y": 417.2153435883287
+        },
+        "end": {
+          "x": 175.9553125,
+          "y": 452.0447293047389
+        },
+        "target": {
+          "x": 175.9553125,
+          "y": 452.0447293047389
+        },
+        "upperAngleDeg": 131.10492517759513,
+        "lowerAngleDeg": 28.077625983259004,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 13,
+      "timeSec": 0.4333,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 278.7470947457415,
+          "y": 340.53088776838825
+        },
+        "mid": {
+          "x": 217.37370627946112,
+          "y": 409.0677916098009
+        },
+        "end": {
+          "x": 281.71294117647057,
+          "y": 472
+        },
+        "target": {
+          "x": 281.71294117647057,
+          "y": 472
+        },
+        "upperAngleDeg": 131.84379160459065,
+        "lowerAngleDeg": 44.36660263814219,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 363.48470648805176
+        },
+        "mid": {
+          "x": 117.54080510849921,
+          "y": 423.0418517246357
+        },
+        "end": {
+          "x": 183.0863888888889,
+          "y": 457.3897257037907
+        },
+        "target": {
+          "x": 183.0863888888889,
+          "y": 457.3897257037907
+        },
+        "upperAngleDeg": 124.18960143327544,
+        "lowerAngleDeg": 27.65590193245932,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 14,
+      "timeSec": 0.4667,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 278.52421551281054,
+          "y": 340.0736516325168
+        },
+        "mid": {
+          "x": 215.98147971611925,
+          "y": 407.54517302536277
+        },
+        "end": {
+          "x": 278.795294117647,
+          "y": 472
+        },
+        "target": {
+          "x": 278.795294117647,
+          "y": 472
+        },
+        "upperAngleDeg": 132.8289808081699,
+        "lowerAngleDeg": 45.73873566490195,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 364.3290910258798
+        },
+        "mid": {
+          "x": 123.67800140131182,
+          "y": 427.62206387588617
+        },
+        "end": {
+          "x": 187.95704861111113,
+          "y": 464.28545283272416
+        },
+        "target": {
+          "x": 187.95704861111113,
+          "y": 464.28545283272416
+        },
+        "upperAngleDeg": 118.46973131550591,
+        "lowerAngleDeg": 29.69950751594177,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 15,
+      "timeSec": 0.5,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 278.32602653175064,
+          "y": 339.6761995031279
+        },
+        "mid": {
+          "x": 214.6273927770306,
+          "y": 406.0575527416846
+        },
+        "end": {
+          "x": 275.8776470588235,
+          "y": 472
+        },
+        "target": {
+          "x": 275.8776470588235,
+          "y": 472
+        },
+        "upperAngleDeg": 133.81852142903418,
+        "lowerAngleDeg": 47.112707679367816,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 365.35
+        },
+        "mid": {
+          "x": 128.22101437933156,
+          "y": 430.90312361286857
+        },
+        "end": {
+          "x": 189.76,
+          "y": 472
+        },
+        "target": {
+          "x": 189.76,
+          "y": 472
+        },
+        "upperAngleDeg": 114.43099533660767,
+        "lowerAngleDeg": 33.73573435373125,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 16,
+      "timeSec": 0.5333,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 278.11116894577003,
+          "y": 339.277254130855
+        },
+        "mid": {
+          "x": 213.32267521119402,
+          "y": 404.5953303395494
+        },
+        "end": {
+          "x": 272.96,
+          "y": 472
+        },
+        "target": {
+          "x": 272.96,
+          "y": 472
+        },
+        "upperAngleDeg": 134.7667860038652,
+        "lowerAngleDeg": 48.49870759008035,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 366.37090897412025
+        },
+        "mid": {
+          "x": 125.49583559890013,
+          "y": 430.6163702658432
+        },
+        "end": {
+          "x": 186.84235294117647,
+          "y": 472
+        },
+        "target": {
+          "x": 186.84235294117647,
+          "y": 472
+        },
+        "upperAngleDeg": 116.83654245279766,
+        "lowerAngleDeg": 34.003133295486386,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 17,
+      "timeSec": 0.5667,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 277.84308598233736,
+          "y": 338.8174989703115
+        },
+        "mid": {
+          "x": 212.07755622319488,
+          "y": 403.15174409294696
+        },
+        "end": {
+          "x": 270.0423529411765,
+          "y": 472
+        },
+        "target": {
+          "x": 270.0423529411765,
+          "y": 472
+        },
+        "upperAngleDeg": 135.6303105505391,
+        "lowerAngleDeg": 49.905268021061495,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.2152935119483
+        },
+        "mid": {
+          "x": 122.93133247957809,
+          "y": 430.0976325137865
+        },
+        "end": {
+          "x": 183.92470588235292,
+          "y": 472
+        },
+        "target": {
+          "x": 183.92470588235292,
+          "y": 472
+        },
+        "upperAngleDeg": 119.14784303015125,
+        "lowerAngleDeg": 34.48901415690417,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 18,
+      "timeSec": 0.6,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 277.4993010769337,
+          "y": 338.25510166369924
+        },
+        "mid": {
+          "x": 210.898756624566,
+          "y": 401.7245232669264
+        },
+        "end": {
+          "x": 267.12470588235294,
+          "y": 472
+        },
+        "target": {
+          "x": 267.12470588235294,
+          "y": 472
+        },
+        "upperAngleDeg": 136.3789923095446,
+        "lowerAngleDeg": 51.33742386506974,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.73715185590083
+        },
+        "mid": {
+          "x": 120.5976611859356,
+          "y": 429.2600341944091
+        },
+        "end": {
+          "x": 181.0070588235294,
+          "y": 472
+        },
+        "target": {
+          "x": 181.0070588235294,
+          "y": 472
+        },
+        "upperAngleDeg": 121.29717139850197,
+        "lowerAngleDeg": 35.27960710252181,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 19,
+      "timeSec": 0.6333,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 277.0775283408017,
+          "y": 337.5775168240484
+        },
+        "mid": {
+          "x": 209.78810439510215,
+          "y": 400.31612873932687
+        },
+        "end": {
+          "x": 264.2070588235294,
+          "y": 472
+        },
+        "target": {
+          "x": 264.2070588235294,
+          "y": 472
+        },
+        "upperAngleDeg": 137.00445955586446,
+        "lowerAngleDeg": 52.795976438432156,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.84624995737437
+        },
+        "mid": {
+          "x": 118.53983734739916,
+          "y": 428.06996259143807
+        },
+        "end": {
+          "x": 178.0894117647059,
+          "y": 472
+        },
+        "target": {
+          "x": 178.0894117647059,
+          "y": 472
+        },
+        "upperAngleDeg": 123.23387270212802,
+        "lowerAngleDeg": 36.416393158426345,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 20,
+      "timeSec": 0.6667,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 276.59775753565157,
+          "y": 336.80761347830037
+        },
+        "mid": {
+          "x": 208.7419196329692,
+          "y": 398.9331739387493
+        },
+        "end": {
+          "x": 261.2894117647059,
+          "y": 472
+        },
+        "target": {
+          "x": 261.2894117647059,
+          "y": 472
+        },
+        "upperAngleDeg": 137.5242708992865,
+        "lowerAngleDeg": 54.277432751628545,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.52372376349894
+        },
+        "mid": {
+          "x": 116.77265983895607,
+          "y": 426.5517376488193
+        },
+        "end": {
+          "x": 175.17176470588237,
+          "y": 472
+        },
+        "target": {
+          "x": 175.17176470588237,
+          "y": 472
+        },
+        "upperAngleDeg": 124.93186744326522,
+        "lowerAngleDeg": 37.89132409179973,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 21,
+      "timeSec": 0.7,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 276.1002723105375,
+          "y": 336.00320744529165
+        },
+        "mid": {
+          "x": 207.75093162274948,
+          "y": 397.585409643205
+        },
+        "end": {
+          "x": 258.37176470588236,
+          "y": 472
+        },
+        "target": {
+          "x": 258.37176470588236,
+          "y": 472
+        },
+        "upperAngleDeg": 137.98140432670434,
+        "lowerAngleDeg": 55.774342065814686,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 366.8253409832541
+        },
+        "mid": {
+          "x": 115.27764323149722,
+          "y": 424.7804980630582
+        },
+        "end": {
+          "x": 172.25411764705882,
+          "y": 472
+        },
+        "target": {
+          "x": 172.25411764705882,
+          "y": 472
+        },
+        "upperAngleDeg": 126.39624011101218,
+        "lowerAngleDeg": 39.65038925666676,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 22,
+      "timeSec": 0.7333,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 275.64021459338386,
+          "y": 335.2501525532013
+        },
+        "mid": {
+          "x": 206.80099558036352,
+          "y": 396.2842571642908
+        },
+        "end": {
+          "x": 255.4541176470588,
+          "y": 472
+        },
+        "target": {
+          "x": 255.4541176470588,
+          "y": 472
+        },
+        "upperAngleDeg": 138.4392196353673,
+        "lowerAngleDeg": 57.276171563366674,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 365.87185834395257
+        },
+        "mid": {
+          "x": 114.00300917638572,
+          "y": 422.8654088428187
+        },
+        "end": {
+          "x": 169.33647058823527,
+          "y": 472
+        },
+        "target": {
+          "x": 169.33647058823527,
+          "y": 472
+        },
+        "upperAngleDeg": 127.6668617690385,
+        "lowerAngleDeg": 41.60419496211191,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 23,
+      "timeSec": 0.7667,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 275.27970729520143,
+          "y": 334.65011361882523
+        },
+        "mid": {
+          "x": 205.8752700674259,
+          "y": 395.04070968390613
+        },
+        "end": {
+          "x": 252.5364705882353,
+          "y": 472
+        },
+        "target": {
+          "x": 252.5364705882353,
+          "y": 472
+        },
+        "upperAngleDeg": 138.97262649787746,
+        "lowerAngleDeg": 58.77114058843778,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 364.8281416560474
+        },
+        "mid": {
+          "x": 112.8686509683864,
+          "y": 420.92770791628396
+        },
+        "end": {
+          "x": 166.41882352941175,
+          "y": 472
+        },
+        "target": {
+          "x": 166.41882352941175,
+          "y": 472
+        },
+        "upperAngleDeg": 128.81621126357757,
+        "lowerAngleDeg": 43.64325929139343,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 24,
+      "timeSec": 0.8,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 275.0787083806345,
+          "y": 334.3049076468875
+        },
+        "mid": {
+          "x": 204.9583110958108,
+          "y": 393.8626937425651
+        },
+        "end": {
+          "x": 249.61882352941177,
+          "y": 472
+        },
+        "target": {
+          "x": 249.61882352941177,
+          "y": 472
+        },
+        "upperAngleDeg": 139.6566040834359,
+        "lowerAngleDeg": 60.249246858649656,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 363.8746590167459
+        },
+        "mid": {
+          "x": 111.7775422500066,
+          "y": 419.0786842282291
+        },
+        "end": {
+          "x": 163.50117647058823,
+          "y": 472
+        },
+        "target": {
+          "x": 163.50117647058823,
+          "y": 472
+        },
+        "upperAngleDeg": 129.9395159346084,
+        "lowerAngleDeg": 45.65573256998438,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 25,
+      "timeSec": 0.8333,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 275.0857797218753,
+          "y": 334.29979175310257
+        },
+        "mid": {
+          "x": 204.0415941150559,
+          "y": 392.7525392630682
+        },
+        "end": {
+          "x": 246.70117647058822,
+          "y": 472
+        },
+        "target": {
+          "x": 246.70117647058822,
+          "y": 472
+        },
+        "upperAngleDeg": 140.553610296494,
+        "lowerAngleDeg": 61.70604187694746,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 363.17627623650105
+        },
+        "mid": {
+          "x": 110.63330326830756,
+          "y": 417.4016950060032
+        },
+        "end": {
+          "x": 160.5835294117647,
+          "y": 472
+        },
+        "target": {
+          "x": 160.5835294117647,
+          "y": 472
+        },
+        "upperAngleDeg": 131.13768843386575,
+        "lowerAngleDeg": 47.54561247978662,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 26,
+      "timeSec": 0.8667,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 275.32990890680287,
+          "y": 334.68825723655743
+        },
+        "mid": {
+          "x": 203.12868060942654,
+          "y": 391.70564609601104
+        },
+        "end": {
+          "x": 243.7835294117647,
+          "y": 472
+        },
+        "target": {
+          "x": 243.7835294117647,
+          "y": 472
+        },
+        "upperAngleDeg": 141.70181097147636,
+        "lowerAngleDeg": 63.14587415058189,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 362.8537500426256
+        },
+        "mid": {
+          "x": 109.36090990506924,
+          "y": 415.9408380653945
+        },
+        "end": {
+          "x": 157.66588235294117,
+          "y": 472
+        },
+        "target": {
+          "x": 157.66588235294117,
+          "y": 472
+        },
+        "upperAngleDeg": 132.49632510523534,
+        "lowerAngleDeg": 49.249232677543645,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 27,
+      "timeSec": 0.9,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 275.8144650938766,
+          "y": 335.4807413891807
+        },
+        "mid": {
+          "x": 202.2374377419064,
+          "y": 390.71135831536964
+        },
+        "end": {
+          "x": 240.86588235294118,
+          "y": 472
+        },
+        "target": {
+          "x": 240.86588235294118,
+          "y": 472
+        },
+        "upperAngleDeg": 143.10626411447214,
+        "lowerAngleDeg": 64.58288577561163,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 362.96284814409915
+        },
+        "mid": {
+          "x": 107.92485103917531,
+          "y": 414.6975507773532
+        },
+        "end": {
+          "x": 154.74823529411765,
+          "y": 472
+        },
+        "target": {
+          "x": 154.74823529411765,
+          "y": 472
+        },
+        "upperAngleDeg": 134.06613162146257,
+        "lowerAngleDeg": 50.74681050251559,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 28,
+      "timeSec": 0.9333,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 276.5142701925986,
+          "y": 336.6391964222071
+        },
+        "mid": {
+          "x": 201.01795904993634,
+          "y": 389.21587379773484
+        },
+        "end": {
+          "x": 238.2592404513889,
+          "y": 471.1493038466338
+        },
+        "target": {
+          "x": 238.2592404513889,
+          "y": 471.1493038466338
+        },
+        "upperAngleDeg": 145.14611208669493,
+        "lowerAngleDeg": 65.55673303968918,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 363.48470648805176
+        },
+        "mid": {
+          "x": 106.33830921283113,
+          "y": 413.63517712403836
+        },
+        "end": {
+          "x": 151.8305882352941,
+          "y": 472
+        },
+        "target": {
+          "x": 151.8305882352941,
+          "y": 472
+        },
+        "upperAngleDeg": 135.85039132123455,
+        "lowerAngleDeg": 52.065478160026196,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 29,
+      "timeSec": 0.9667,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 277.3765408792174,
+          "y": 338.07868827165754
+        },
+        "mid": {
+          "x": 197.5000555292993,
+          "y": 383.7267669622697
+        },
+        "end": {
+          "x": 240.40529079861113,
+          "y": 462.8414987540479
+        },
+        "target": {
+          "x": 240.40529079861113,
+          "y": 462.8414987540479
+        },
+        "upperAngleDeg": 150.252754235091,
+        "lowerAngleDeg": 61.5282865216988,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 364.3290910258798
+        },
+        "mid": {
+          "x": 104.6596210309728,
+          "y": 412.69027351184224
+        },
+        "end": {
+          "x": 148.91294117647058,
+          "y": 472
+        },
+        "target": {
+          "x": 148.91294117647058,
+          "y": 472
+        },
+        "upperAngleDeg": 137.80290022349072,
+        "lowerAngleDeg": 53.271932608265246,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 30,
+      "timeSec": 1,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 278.32602653175064,
+          "y": 339.6761995031279
+        },
+        "mid": {
+          "x": 195.85934813763686,
+          "y": 380.4591242957639
+        },
+        "end": {
+          "x": 245.5383203125,
+          "y": 455.5057746117452
+        },
+        "target": {
+          "x": 245.5383203125,
+          "y": 455.5057746117452
+        },
+        "upperAngleDeg": 153.68584466116639,
+        "lowerAngleDeg": 56.49645490747251,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 365.35
+        },
+        "mid": {
+          "x": 102.97736024228143,
+          "y": 411.7882290154602
+        },
+        "end": {
+          "x": 145.99529411764706,
+          "y": 472
+        },
+        "target": {
+          "x": 145.99529411764706,
+          "y": 472
+        },
+        "upperAngleDeg": 139.83616870460366,
+        "lowerAngleDeg": 54.45632035985224,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 31,
+      "timeSec": 1.0333,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 279.2740215534354,
+          "y": 341.28568443791323
+        },
+        "mid": {
+          "x": 195.91740916066829,
+          "y": 380.2173575383849
+        },
+        "end": {
+          "x": 252.8510373263889,
+          "y": 449.92074328030895
+        },
+        "target": {
+          "x": 252.8510373263889,
+          "y": 449.92074328030895
+        },
+        "upperAngleDeg": 154.9650920090181,
+        "lowerAngleDeg": 50.75809826528421,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 366.3709089741203
+        },
+        "mid": {
+          "x": 101.38966566512929,
+          "y": 410.8598968980342
+        },
+        "end": {
+          "x": 143.07764705882352,
+          "y": 472
+        },
+        "target": {
+          "x": 143.07764705882352,
+          "y": 472
+        },
+        "upperAngleDeg": 141.83686680179636,
+        "lowerAngleDeg": 55.71213308008946,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 32,
+      "timeSec": 1.0667,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 280.1301595075404,
+          "y": 342.75732374883376
+        },
+        "mid": {
+          "x": 197.57563076844536,
+          "y": 383.3621237688552
+        },
+        "end": {
+          "x": 261.5361501736111,
+          "y": 446.6791985387893
+        },
+        "target": {
+          "x": 261.5361501736111,
+          "y": 446.6791985387893
+        },
+        "upperAngleDeg": 153.809535354153,
+        "lowerAngleDeg": 44.710346914399516,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.2152935119483
+        },
+        "mid": {
+          "x": 99.98445379771616,
+          "y": 409.855607756225
+        },
+        "end": {
+          "x": 140.16,
+          "y": 472
+        },
+        "target": {
+          "x": 140.16,
+          "y": 472
+        },
+        "upperAngleDeg": 143.68482673538142,
+        "lowerAngleDeg": 57.11785415073636,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 33,
+      "timeSec": 1.1,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 280.81518513387016,
+          "y": 343.9580450503603
+        },
+        "mid": {
+          "x": 200.85917215370603,
+          "y": 389.4666814649555
+        },
+        "end": {
+          "x": 270.78636718750005,
+          "y": 446.1251971065229
+        },
+        "target": {
+          "x": 270.78636718750005,
+          "y": 446.1251971065229
+        },
+        "upperAngleDeg": 150.35272704359915,
+        "lowerAngleDeg": 39.01612359871705,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.73715185590083
+        },
+        "mid": {
+          "x": 98.82517672408053,
+          "y": 408.75349360237675
+        },
+        "end": {
+          "x": 137.24235294117648,
+          "y": 472
+        },
+        "target": {
+          "x": 137.24235294117648,
+          "y": 472
+        },
+        "upperAngleDeg": 145.27268442855993,
+        "lowerAngleDeg": 58.72467852076214,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 34,
+      "timeSec": 1.1333,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 281.27246849340446,
+          "y": 344.78992355315677
+        },
+        "mid": {
+          "x": 205.69035261170148,
+          "y": 397.24317663478007
+        },
+        "end": {
+          "x": 279.7943967013889,
+          "y": 448.3175405520494
+        },
+        "target": {
+          "x": 279.7943967013889,
+          "y": 448.3175405520494
+        },
+        "upperAngleDeg": 145.23972822628733,
+        "lowerAngleDeg": 34.575584689175116,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.84624995737437
+        },
+        "mid": {
+          "x": 97.94368370391203,
+          "y": 407.56071675404985
+        },
+        "end": {
+          "x": 134.32470588235293,
+          "y": 472
+        },
+        "target": {
+          "x": 134.32470588235293,
+          "y": 472
+        },
+        "upperAngleDeg": 146.52385046127523,
+        "lowerAngleDeg": 60.551869248629636,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 35,
+      "timeSec": 1.1667,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 281.476048961819,
+          "y": 345.2032208932924
+        },
+        "mid": {
+          "x": 211.60367409202985,
+          "y": 405.051790049586
+        },
+        "end": {
+          "x": 287.75294704861113,
+          "y": 453.02353410985626
+        },
+        "target": {
+          "x": 287.75294704861113,
+          "y": 453.02353410985626
+        },
+        "upperAngleDeg": 139.418582964056,
+        "lowerAngleDeg": 32.209689984778805,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.52372376349894
+        },
+        "mid": {
+          "x": 97.33911894524013,
+          "y": 406.3084824924156
+        },
+        "end": {
+          "x": 131.4070588235294,
+          "y": 472
+        },
+        "target": {
+          "x": 131.4070588235294,
+          "y": 472
+        },
+        "upperAngleDeg": 147.40636424535222,
+        "lowerAngleDeg": 62.58852617573423,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 36,
+      "timeSec": 1.2,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 281.4335374064592,
+          "y": 345.20162481437626
+        },
+        "mid": {
+          "x": 217.79086303058403,
+          "y": 411.63663063424747
+        },
+        "end": {
+          "x": 293.8547265625,
+          "y": 459.74368484252403
+        },
+        "target": {
+          "x": 293.8547265625,
+          "y": 459.74368484252403
+        },
+        "upperAngleDeg": 133.7702406891465,
+        "lowerAngleDeg": 32.31155633538102,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 366.8253409832541
+        },
+        "mid": {
+          "x": 95.39917022171892,
+          "y": 402.39409287407364
+        },
+        "end": {
+          "x": 130.9084375,
+          "y": 467.31783227161293
+        },
+        "target": {
+          "x": 130.9084375,
+          "y": 467.31783227161293
+        },
+        "upperAngleDeg": 150.39548102815758,
+        "lowerAngleDeg": 61.32407013687465,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 37,
+      "timeSec": 1.2333,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 281.1831786302341,
+          "y": 344.83862720674756
+        },
+        "mid": {
+          "x": 223.38051459760692,
+          "y": 416.4127288827814
+        },
+        "end": {
+          "x": 297.2924435763889,
+          "y": 467.7647176917407
+        },
+        "target": {
+          "x": 297.2924435763889,
+          "y": 467.7647176917407
+        },
+        "upperAngleDeg": 128.92406143366102,
+        "lowerAngleDeg": 34.79051711299986,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 365.87185834395257
+        },
+        "mid": {
+          "x": 93.73569221587562,
+          "y": 398.3387452447216
+        },
+        "end": {
+          "x": 134.6488888888889,
+          "y": 460
+        },
+        "target": {
+          "x": 134.6488888888889,
+          "y": 460
+        },
+        "upperAngleDeg": 153.19669771867268,
+        "lowerAngleDeg": 56.435110517535584,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 38,
+      "timeSec": 1.2667,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 280.7855704270164,
+          "y": 344.205669788675
+        },
+        "mid": {
+          "x": 224.86336288373838,
+          "y": 417.2584363583713
+        },
+        "end": {
+          "x": 296.30117647058825,
+          "y": 472
+        },
+        "target": {
+          "x": 296.30117647058825,
+          "y": 472
+        },
+        "upperAngleDeg": 127.43421171405808,
+        "lowerAngleDeg": 37.46232285510618,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 364.8281416560474
+        },
+        "mid": {
+          "x": 93.62883394081364,
+          "y": 397.08264491033196
+        },
+        "end": {
+          "x": 140.9726736111111,
+          "y": 453.95584462050454
+        },
+        "target": {
+          "x": 140.9726736111111,
+          "y": 453.95584462050454
+        },
+        "upperAngleDeg": 153.3858939825097,
+        "lowerAngleDeg": 50.224462830915215,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 39,
+      "timeSec": 1.3,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 280.311667245944,
+          "y": 343.4143264049159
+        },
+        "mid": {
+          "x": 223.25812536075284,
+          "y": 415.58698991648885
+        },
+        "end": {
+          "x": 293.3835294117647,
+          "y": 472
+        },
+        "target": {
+          "x": 293.3835294117647,
+          "y": 472
+        },
+        "upperAngleDeg": 128.3268841855516,
+        "lowerAngleDeg": 38.81525024102726,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 363.8746590167459
+        },
+        "mid": {
+          "x": 95.20145869765747,
+          "y": 399.0931656616617
+        },
+        "end": {
+          "x": 149.07250000000002,
+          "y": 449.82689121972913
+        },
+        "target": {
+          "x": 149.07250000000002,
+          "y": 449.82689121972913
+        },
+        "upperAngleDeg": 150.7155388088197,
+        "lowerAngleDeg": 43.28209471180018,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 40,
+      "timeSec": 1.3333,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 279.82948961924524,
+          "y": 342.575989146766
+        },
+        "mid": {
+          "x": 221.72631372495744,
+          "y": 413.90635400632254
+        },
+        "end": {
+          "x": 290.46588235294115,
+          "y": 472
+        },
+        "target": {
+          "x": 290.46588235294115,
+          "y": 472
+        },
+        "upperAngleDeg": 129.16503411147966,
+        "lowerAngleDeg": 40.20204550842355,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 363.17627623650105
+        },
+        "mid": {
+          "x": 98.68687205044432,
+          "y": 403.9923619483823
+        },
+        "end": {
+          "x": 158.14107638888888,
+          "y": 448.05138584227353
+        },
+        "target": {
+          "x": 158.14107638888888,
+          "y": 448.05138584227353
+        },
+        "upperAngleDeg": 145.46635500115303,
+        "lowerAngleDeg": 36.54059725356979,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 41,
+      "timeSec": 1.3667,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 279.3922198280934,
+          "y": 341.7829861574161
+        },
+        "mid": {
+          "x": 220.24407454850305,
+          "y": 412.249268236042
+        },
+        "end": {
+          "x": 287.54823529411766,
+          "y": 472
+        },
+        "target": {
+          "x": 287.54823529411766,
+          "y": 472
+        },
+        "upperAngleDeg": 130.00950050682746,
+        "lowerAngleDeg": 41.59776328697951,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 362.8537500426256
+        },
+        "mid": {
+          "x": 104.04633346029144,
+          "y": 410.5297593861302
+        },
+        "end": {
+          "x": 167.37111111111113,
+          "y": 448.81778016906236
+        },
+        "target": {
+          "x": 167.37111111111113,
+          "y": 448.81778016906236
+        },
+        "upperAngleDeg": 138.5346648891269,
+        "lowerAngleDeg": 31.158390395446453,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 42,
+      "timeSec": 1.4,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 279.0300251247334,
+          "y": 341.0946703754186
+        },
+        "mid": {
+          "x": 218.79537817956836,
+          "y": 410.63449570875775
+        },
+        "end": {
+          "x": 284.6305882352941,
+          "y": 472
+        },
+        "target": {
+          "x": 284.6305882352941,
+          "y": 472
+        },
+        "upperAngleDeg": 130.8987575740776,
+        "lowerAngleDeg": 42.98751169895889,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 362.96284814409915
+        },
+        "mid": {
+          "x": 110.66431855276772,
+          "y": 417.2153435883287
+        },
+        "end": {
+          "x": 175.9553125,
+          "y": 452.0447293047389
+        },
+        "target": {
+          "x": 175.9553125,
+          "y": 452.0447293047389
+        },
+        "upperAngleDeg": 131.10492517759513,
+        "lowerAngleDeg": 28.077625983259004,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 43,
+      "timeSec": 1.4333,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 278.7470947457415,
+          "y": 340.53088776838825
+        },
+        "mid": {
+          "x": 217.37370627946112,
+          "y": 409.0677916098009
+        },
+        "end": {
+          "x": 281.71294117647057,
+          "y": 472
+        },
+        "target": {
+          "x": 281.71294117647057,
+          "y": 472
+        },
+        "upperAngleDeg": 131.84379160459065,
+        "lowerAngleDeg": 44.36660263814219,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 363.48470648805176
+        },
+        "mid": {
+          "x": 117.54080510849921,
+          "y": 423.0418517246357
+        },
+        "end": {
+          "x": 183.0863888888889,
+          "y": 457.3897257037907
+        },
+        "target": {
+          "x": 183.0863888888889,
+          "y": 457.3897257037907
+        },
+        "upperAngleDeg": 124.18960143327544,
+        "lowerAngleDeg": 27.65590193245932,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 44,
+      "timeSec": 1.4667,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "SALINIM",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 278.52421551281054,
+          "y": 340.07365163251677
+        },
+        "mid": {
+          "x": 215.98147971611928,
+          "y": 407.54517302536277
+        },
+        "end": {
+          "x": 278.7952941176471,
+          "y": 472
+        },
+        "target": {
+          "x": 278.7952941176471,
+          "y": 472
+        },
+        "upperAngleDeg": 132.82898080816986,
+        "lowerAngleDeg": 45.73873566490193,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 364.32909102587973
+        },
+        "mid": {
+          "x": 123.67800140131179,
+          "y": 427.6220638758861
+        },
+        "end": {
+          "x": 187.9570486111111,
+          "y": 464.2854528327241
+        },
+        "target": {
+          "x": 187.9570486111111,
+          "y": 464.2854528327241
+        },
+        "upperAngleDeg": 118.46973131550592,
+        "lowerAngleDeg": 29.69950751594177,
+        "clamped": false,
+        "grounded": false
+      }
+    },
+    {
+      "frame": 45,
+      "timeSec": 1.5,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 278.32602653175064,
+          "y": 339.6761995031279
+        },
+        "mid": {
+          "x": 214.6273927770306,
+          "y": 406.0575527416846
+        },
+        "end": {
+          "x": 275.8776470588235,
+          "y": 472
+        },
+        "target": {
+          "x": 275.8776470588235,
+          "y": 472
+        },
+        "upperAngleDeg": 133.81852142903418,
+        "lowerAngleDeg": 47.112707679367816,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 365.35
+        },
+        "mid": {
+          "x": 128.22101437933156,
+          "y": 430.90312361286857
+        },
+        "end": {
+          "x": 189.76,
+          "y": 472
+        },
+        "target": {
+          "x": 189.76,
+          "y": 472
+        },
+        "upperAngleDeg": 114.43099533660767,
+        "lowerAngleDeg": 33.73573435373125,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 46,
+      "timeSec": 1.5333,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 278.11116894577,
+          "y": 339.27725413085506
+        },
+        "mid": {
+          "x": 213.32267521119397,
+          "y": 404.59533033954943
+        },
+        "end": {
+          "x": 272.96,
+          "y": 472
+        },
+        "target": {
+          "x": 272.96,
+          "y": 472
+        },
+        "upperAngleDeg": 134.7667860038652,
+        "lowerAngleDeg": 48.498707590080286,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 366.3709089741203
+        },
+        "mid": {
+          "x": 125.49583559890004,
+          "y": 430.6163702658432
+        },
+        "end": {
+          "x": 186.84235294117644,
+          "y": 472
+        },
+        "target": {
+          "x": 186.84235294117644,
+          "y": 472
+        },
+        "upperAngleDeg": 116.83654245279774,
+        "lowerAngleDeg": 34.00313329548636,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 47,
+      "timeSec": 1.5667,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 277.84308598233736,
+          "y": 338.8174989703115
+        },
+        "mid": {
+          "x": 212.07755622319488,
+          "y": 403.15174409294696
+        },
+        "end": {
+          "x": 270.0423529411765,
+          "y": 472
+        },
+        "target": {
+          "x": 270.0423529411765,
+          "y": 472
+        },
+        "upperAngleDeg": 135.6303105505391,
+        "lowerAngleDeg": 49.905268021061495,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.2152935119483
+        },
+        "mid": {
+          "x": 122.93133247957809,
+          "y": 430.0976325137865
+        },
+        "end": {
+          "x": 183.92470588235292,
+          "y": 472
+        },
+        "target": {
+          "x": 183.92470588235292,
+          "y": 472
+        },
+        "upperAngleDeg": 119.14784303015125,
+        "lowerAngleDeg": 34.48901415690417,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 48,
+      "timeSec": 1.6,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 277.4993010769337,
+          "y": 338.25510166369924
+        },
+        "mid": {
+          "x": 210.898756624566,
+          "y": 401.7245232669264
+        },
+        "end": {
+          "x": 267.12470588235294,
+          "y": 472
+        },
+        "target": {
+          "x": 267.12470588235294,
+          "y": 472
+        },
+        "upperAngleDeg": 136.3789923095446,
+        "lowerAngleDeg": 51.33742386506974,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.73715185590083
+        },
+        "mid": {
+          "x": 120.5976611859356,
+          "y": 429.2600341944091
+        },
+        "end": {
+          "x": 181.0070588235294,
+          "y": 472
+        },
+        "target": {
+          "x": 181.0070588235294,
+          "y": 472
+        },
+        "upperAngleDeg": 121.29717139850197,
+        "lowerAngleDeg": 35.27960710252181,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 49,
+      "timeSec": 1.6333,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 277.0775283408017,
+          "y": 337.5775168240484
+        },
+        "mid": {
+          "x": 209.78810439510215,
+          "y": 400.31612873932687
+        },
+        "end": {
+          "x": 264.2070588235294,
+          "y": 472
+        },
+        "target": {
+          "x": 264.2070588235294,
+          "y": 472
+        },
+        "upperAngleDeg": 137.00445955586446,
+        "lowerAngleDeg": 52.795976438432156,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.84624995737437
+        },
+        "mid": {
+          "x": 118.53983734739916,
+          "y": 428.06996259143807
+        },
+        "end": {
+          "x": 178.0894117647059,
+          "y": 472
+        },
+        "target": {
+          "x": 178.0894117647059,
+          "y": 472
+        },
+        "upperAngleDeg": 123.23387270212802,
+        "lowerAngleDeg": 36.416393158426345,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 50,
+      "timeSec": 1.6667,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "TEMAS"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 276.59775753565157,
+          "y": 336.80761347830037
+        },
+        "mid": {
+          "x": 208.74191963296914,
+          "y": 398.93317393874923
+        },
+        "end": {
+          "x": 261.28941176470585,
+          "y": 472
+        },
+        "target": {
+          "x": 261.28941176470585,
+          "y": 472
+        },
+        "upperAngleDeg": 137.52427089928656,
+        "lowerAngleDeg": 54.27743275162856,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 367.52372376349894
+        },
+        "mid": {
+          "x": 116.77265983895607,
+          "y": 426.5517376488193
+        },
+        "end": {
+          "x": 175.17176470588234,
+          "y": 472
+        },
+        "target": {
+          "x": 175.17176470588234,
+          "y": 472
+        },
+        "upperAngleDeg": 124.93186744326522,
+        "lowerAngleDeg": 37.891324091799746,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 51,
+      "timeSec": 1.7,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 276.1002723105375,
+          "y": 336.00320744529165
+        },
+        "mid": {
+          "x": 207.75093162274948,
+          "y": 397.585409643205
+        },
+        "end": {
+          "x": 258.37176470588236,
+          "y": 472
+        },
+        "target": {
+          "x": 258.37176470588236,
+          "y": 472
+        },
+        "upperAngleDeg": 137.98140432670434,
+        "lowerAngleDeg": 55.774342065814686,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 366.8253409832541
+        },
+        "mid": {
+          "x": 115.27764323149722,
+          "y": 424.7804980630582
+        },
+        "end": {
+          "x": 172.25411764705882,
+          "y": 472
+        },
+        "target": {
+          "x": 172.25411764705882,
+          "y": 472
+        },
+        "upperAngleDeg": 126.39624011101218,
+        "lowerAngleDeg": 39.65038925666676,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 52,
+      "timeSec": 1.7333,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "SALINIM",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 275.64021459338386,
+          "y": 335.2501525532013
+        },
+        "mid": {
+          "x": 206.80099558036352,
+          "y": 396.2842571642908
+        },
+        "end": {
+          "x": 255.4541176470588,
+          "y": 472
+        },
+        "target": {
+          "x": 255.4541176470588,
+          "y": 472
+        },
+        "upperAngleDeg": 138.4392196353673,
+        "lowerAngleDeg": 57.276171563366674,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 365.87185834395257
+        },
+        "mid": {
+          "x": 114.00300917638572,
+          "y": 422.8654088428187
+        },
+        "end": {
+          "x": 169.33647058823527,
+          "y": 472
+        },
+        "target": {
+          "x": 169.33647058823527,
+          "y": 472
+        },
+        "upperAngleDeg": 127.6668617690385,
+        "lowerAngleDeg": 41.60419496211191,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 53,
+      "timeSec": 1.7667,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 275.27970729520143,
+          "y": 334.65011361882523
+        },
+        "mid": {
+          "x": 205.8752700674259,
+          "y": 395.04070968390613
+        },
+        "end": {
+          "x": 252.5364705882353,
+          "y": 472
+        },
+        "target": {
+          "x": 252.5364705882353,
+          "y": 472
+        },
+        "upperAngleDeg": 138.97262649787746,
+        "lowerAngleDeg": 58.77114058843778,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 364.8281416560474
+        },
+        "mid": {
+          "x": 112.8686509683864,
+          "y": 420.92770791628396
+        },
+        "end": {
+          "x": 166.41882352941175,
+          "y": 472
+        },
+        "target": {
+          "x": 166.41882352941175,
+          "y": 472
+        },
+        "upperAngleDeg": 128.81621126357757,
+        "lowerAngleDeg": 43.64325929139343,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 54,
+      "timeSec": 1.8,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 275.0787083806345,
+          "y": 334.3049076468875
+        },
+        "mid": {
+          "x": 204.9583110958108,
+          "y": 393.8626937425651
+        },
+        "end": {
+          "x": 249.61882352941177,
+          "y": 472
+        },
+        "target": {
+          "x": 249.61882352941177,
+          "y": 472
+        },
+        "upperAngleDeg": 139.6566040834359,
+        "lowerAngleDeg": 60.249246858649656,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 363.8746590167459
+        },
+        "mid": {
+          "x": 111.7775422500066,
+          "y": 419.0786842282291
+        },
+        "end": {
+          "x": 163.50117647058823,
+          "y": 472
+        },
+        "target": {
+          "x": 163.50117647058823,
+          "y": 472
+        },
+        "upperAngleDeg": 129.9395159346084,
+        "lowerAngleDeg": 45.65573256998438,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 55,
+      "timeSec": 1.8333,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 275.0857797218753,
+          "y": 334.29979175310257
+        },
+        "mid": {
+          "x": 204.0415941150559,
+          "y": 392.7525392630682
+        },
+        "end": {
+          "x": 246.70117647058822,
+          "y": 472
+        },
+        "target": {
+          "x": 246.70117647058822,
+          "y": 472
+        },
+        "upperAngleDeg": 140.553610296494,
+        "lowerAngleDeg": 61.70604187694746,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 363.17627623650105
+        },
+        "mid": {
+          "x": 110.63330326830759,
+          "y": 417.40169500600325
+        },
+        "end": {
+          "x": 160.58352941176472,
+          "y": 472
+        },
+        "target": {
+          "x": 160.58352941176472,
+          "y": 472
+        },
+        "upperAngleDeg": 131.13768843386572,
+        "lowerAngleDeg": 47.5456124797866,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 56,
+      "timeSec": 1.8667,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 275.32990890680287,
+          "y": 334.68825723655743
+        },
+        "mid": {
+          "x": 203.12868060942654,
+          "y": 391.70564609601104
+        },
+        "end": {
+          "x": 243.7835294117647,
+          "y": 472
+        },
+        "target": {
+          "x": 243.7835294117647,
+          "y": 472
+        },
+        "upperAngleDeg": 141.70181097147636,
+        "lowerAngleDeg": 63.14587415058189,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 362.8537500426256
+        },
+        "mid": {
+          "x": 109.36090990506924,
+          "y": 415.9408380653945
+        },
+        "end": {
+          "x": 157.66588235294117,
+          "y": 472
+        },
+        "target": {
+          "x": 157.66588235294117,
+          "y": 472
+        },
+        "upperAngleDeg": 132.49632510523534,
+        "lowerAngleDeg": 49.249232677543645,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 57,
+      "timeSec": 1.9,
+      "pawStates": {
+        "nearFront": "TEMAS",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 275.8144650938766,
+          "y": 335.4807413891807
+        },
+        "mid": {
+          "x": 202.2374377419064,
+          "y": 390.71135831536964
+        },
+        "end": {
+          "x": 240.86588235294118,
+          "y": 472
+        },
+        "target": {
+          "x": 240.86588235294118,
+          "y": 472
+        },
+        "upperAngleDeg": 143.10626411447214,
+        "lowerAngleDeg": 64.58288577561163,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 362.96284814409915
+        },
+        "mid": {
+          "x": 107.92485103917531,
+          "y": 414.6975507773532
+        },
+        "end": {
+          "x": 154.74823529411765,
+          "y": 472
+        },
+        "target": {
+          "x": 154.74823529411765,
+          "y": 472
+        },
+        "upperAngleDeg": 134.06613162146257,
+        "lowerAngleDeg": 50.74681050251559,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 58,
+      "timeSec": 1.9333,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 276.5142701925986,
+          "y": 336.6391964222071
+        },
+        "mid": {
+          "x": 201.01795904993634,
+          "y": 389.21587379773484
+        },
+        "end": {
+          "x": 238.2592404513889,
+          "y": 471.1493038466338
+        },
+        "target": {
+          "x": 238.2592404513889,
+          "y": 471.1493038466338
+        },
+        "upperAngleDeg": 145.14611208669493,
+        "lowerAngleDeg": 65.55673303968918,
+        "clamped": false,
+        "grounded": true
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 363.48470648805176
+        },
+        "mid": {
+          "x": 106.33830921283113,
+          "y": 413.63517712403836
+        },
+        "end": {
+          "x": 151.8305882352941,
+          "y": 472
+        },
+        "target": {
+          "x": 151.8305882352941,
+          "y": 472
+        },
+        "upperAngleDeg": 135.85039132123455,
+        "lowerAngleDeg": 52.065478160026196,
+        "clamped": false,
+        "grounded": true
+      }
+    },
+    {
+      "frame": 59,
+      "timeSec": 1.9667,
+      "pawStates": {
+        "nearFront": "SALINIM",
+        "farFront": "TEMAS",
+        "nearHind": "TEMAS",
+        "farHind": "SALINIM"
+      },
+      "frontIk": {
+        "origin": {
+          "x": 277.3765408792174,
+          "y": 338.0786882716575
+        },
+        "mid": {
+          "x": 197.50005552929935,
+          "y": 383.7267669622697
+        },
+        "end": {
+          "x": 240.4052907986111,
+          "y": 462.84149875404796
+        },
+        "target": {
+          "x": 240.4052907986111,
+          "y": 462.84149875404796
+        },
+        "upperAngleDeg": 150.25275423509095,
+        "lowerAngleDeg": 61.52828652169887,
+        "clamped": false,
+        "grounded": false
+      },
+      "hindIk": {
+        "origin": {
+          "x": 158,
+          "y": 364.32909102587973
+        },
+        "mid": {
+          "x": 104.65962103097284,
+          "y": 412.69027351184224
+        },
+        "end": {
+          "x": 148.9129411764706,
+          "y": 472
+        },
+        "target": {
+          "x": 148.9129411764706,
+          "y": 472
+        },
+        "upperAngleDeg": 137.80290022349067,
+        "lowerAngleDeg": 53.271932608265246,
+        "clamped": false,
+        "grounded": true
+      }
+    }
+  ]
+}

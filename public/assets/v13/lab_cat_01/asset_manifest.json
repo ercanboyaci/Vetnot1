@@ -1,0 +1,244 @@
+{
+  "characterId": "LAB_CAT_01",
+  "version": "V1.3-REF",
+  "generatedAt": "2026-12-16T06:55:24.742Z",
+  "sourceReference": "/assets/aistudio/554da636-d010-4017-ab37-d13c5c3b5434_ff9bb7f0.png",
+  "views": {
+    "front": {
+      "fileName": "view_front.png",
+      "width": 362,
+      "height": 494
+    },
+    "three_quarter": {
+      "fileName": "view_three_quarter.png",
+      "width": 378,
+      "height": 503
+    },
+    "side": {
+      "fileName": "view_side.png",
+      "width": 393,
+      "height": 502
+    },
+    "back": {
+      "fileName": "view_back.png",
+      "width": 325,
+      "height": 499
+    }
+  },
+  "expressions": [
+    {
+      "id": "happy",
+      "labelTr": "Mutlu",
+      "fileName": "expr_happy.png",
+      "width": 240,
+      "height": 249
+    },
+    {
+      "id": "curious",
+      "labelTr": "Meraklı / Düşünceli",
+      "fileName": "expr_curious.png",
+      "width": 230,
+      "height": 248
+    },
+    {
+      "id": "surprised",
+      "labelTr": "Şaşkın",
+      "fileName": "expr_surprised.png",
+      "width": 251,
+      "height": 257
+    },
+    {
+      "id": "excited",
+      "labelTr": "Neşeli Kahkaha",
+      "fileName": "expr_excited.png",
+      "width": 244,
+      "height": 237
+    },
+    {
+      "id": "sad",
+      "labelTr": "Üzgün",
+      "fileName": "expr_sad.png",
+      "width": 219,
+      "height": 234
+    },
+    {
+      "id": "angry",
+      "labelTr": "Kızgın",
+      "fileName": "expr_angry.png",
+      "width": 235,
+      "height": 233
+    },
+    {
+      "id": "sleepy",
+      "labelTr": "Uykulu / Esneyen",
+      "fileName": "expr_sleepy.png",
+      "width": 246,
+      "height": 251
+    },
+    {
+      "id": "relaxed",
+      "labelTr": "Rahat / Huzurlu",
+      "fileName": "expr_relaxed.png",
+      "width": 242,
+      "height": 241
+    },
+    {
+      "id": "scared",
+      "labelTr": "Korkmuş / Endişeli",
+      "fileName": "expr_scared.png",
+      "width": 236,
+      "height": 253
+    },
+    {
+      "id": "playful",
+      "labelTr": "Oyunbaz / Göz Kırpan",
+      "fileName": "expr_playful.png",
+      "width": 243,
+      "height": 254
+    },
+    {
+      "id": "worried",
+      "labelTr": "Koklayan / Dikkatli",
+      "fileName": "expr_worried.png",
+      "width": 242,
+      "height": 249
+    },
+    {
+      "id": "affectionate",
+      "labelTr": "Sevecen / Mutlu",
+      "fileName": "expr_affectionate.png",
+      "width": 243,
+      "height": 256
+    }
+  ],
+  "parts": [
+    {
+      "id": "head_side",
+      "labelTr": "Baş & Yüz (Yan)",
+      "fileName": "part_head_side.png",
+      "width": 227,
+      "height": 273
+    },
+    {
+      "id": "head_front",
+      "labelTr": "Baş & Yüz (Ön)",
+      "fileName": "part_head_front.png",
+      "width": 263,
+      "height": 233
+    },
+    {
+      "id": "head_three_quarter",
+      "labelTr": "Baş & Yüz (3/4)",
+      "fileName": "part_head_three_quarter.png",
+      "width": 285,
+      "height": 253
+    },
+    {
+      "id": "torso",
+      "labelTr": "Gövde & Göğüs Kürkü",
+      "fileName": "part_torso.png",
+      "width": 210,
+      "height": 191
+    },
+    {
+      "id": "tail",
+      "labelTr": "Kuyruk (Deforme Mesh)",
+      "fileName": "part_tail.png",
+      "width": 131,
+      "height": 214
+    },
+    {
+      "id": "ear_left",
+      "labelTr": "Sol Kulak",
+      "fileName": "part_ear_left.png",
+      "width": 85,
+      "height": 121
+    },
+    {
+      "id": "ear_right",
+      "labelTr": "Sağ Kulak",
+      "fileName": "part_ear_right.png",
+      "width": 125,
+      "height": 121
+    },
+    {
+      "id": "collar_tag",
+      "labelTr": "Tasma & Pati Madalyon",
+      "fileName": "part_collar_tag.png",
+      "width": 125,
+      "height": 71
+    },
+    {
+      "id": "leg_front_near",
+      "labelTr": "Ön Bacak (Yakın)",
+      "fileName": "part_leg_front_near.png",
+      "width": 109,
+      "height": 194
+    },
+    {
+      "id": "leg_front_far",
+      "labelTr": "Ön Bacak (Uzak)",
+      "fileName": "part_leg_front_far.png",
+      "width": 109,
+      "height": 194
+    },
+    {
+      "id": "leg_hind_near",
+      "labelTr": "Arka Bacak (Yakın)",
+      "fileName": "part_leg_hind_near.png",
+      "width": 135,
+      "height": 202
+    },
+    {
+      "id": "leg_hind_far",
+      "labelTr": "Arka Bacak (Uzak)",
+      "fileName": "part_leg_hind_far.png",
+      "width": 135,
+      "height": 202
+    }
+  ],
+  "palette": [
+    {
+      "id": "coat_orange",
+      "nameTr": "Ana Turuncu Kürk",
+      "hex": "#FD9A32",
+      "usageTr": "Baş, sırt, yan gövde ve kuyruk ana kürk dolgusu"
+    },
+    {
+      "id": "tabby_stripe",
+      "nameTr": "Kehribar Tekir Şerit",
+      "hex": "#D35F17",
+      "usageTr": "Alın M-işareti, yanak, gövde ve kuyruk şeritleri"
+    },
+    {
+      "id": "cream_fur",
+      "nameTr": "Krem Göğüs & Pati",
+      "hex": "#FDE7CC",
+      "usageTr": "Ağız çevresi, göğüs kürkü, pati uçları ve kuyruk ucu"
+    },
+    {
+      "id": "iris_green",
+      "nameTr": "Zümrüt Yeşili İris",
+      "hex": "#679512",
+      "usageTr": "Göz irisi ve canlı odak vurgusu"
+    },
+    {
+      "id": "collar_red",
+      "nameTr": "Kırmızı Tasma",
+      "hex": "#B62E2C",
+      "usageTr": "Boyun tasması ana rengi"
+    },
+    {
+      "id": "tag_gold",
+      "nameTr": "Altın Pati Madalyon",
+      "hex": "#FDB55F",
+      "usageTr": "Tasma pati madalyonu"
+    },
+    {
+      "id": "ink_outline",
+      "nameTr": "Koyu Kahve Kontur",
+      "hex": "#0B0703",
+      "usageTr": "El çizimi dış ve iç kontur çizgileri"
+    }
+  ]
+}

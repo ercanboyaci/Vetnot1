@@ -1,0 +1,288 @@
+{
+  "generatedAt": "2026-12-16T06:20:22.788Z",
+  "exportDir": "exports/character_visual_audit",
+  "zeroCostPolicyEnforced": true,
+  "masterTimelinePreserved": true,
+  "files": [
+    {
+      "key": "lab_cat_01_svg",
+      "itemNumber": "1",
+      "labelTr": "LAB_CAT_01 (Mevcut V1 · 3/4 Görünüm) (SVG)",
+      "format": "SVG",
+      "fileName": "LAB_CAT_01_v1.svg",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_v1.svg",
+      "bytes": 12025
+    },
+    {
+      "key": "lab_cat_01_png",
+      "itemNumber": "1",
+      "labelTr": "LAB_CAT_01 (Mevcut V1 · 3/4 Görünüm) (1680×2080 PNG)",
+      "format": "PNG",
+      "fileName": "LAB_CAT_01_v1_1680x2080.png",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_v1_1680x2080.png",
+      "bytes": 278321,
+      "widthPx": 1680,
+      "heightPx": 2080
+    },
+    {
+      "key": "lab_owner_female_01_svg",
+      "itemNumber": "2",
+      "labelTr": "LAB_OWNER_FEMALE_01 (Mevcut V1 · Elif) (SVG)",
+      "format": "SVG",
+      "fileName": "LAB_OWNER_FEMALE_01_v1.svg",
+      "publicUrl": "/exports/character_visual_audit/LAB_OWNER_FEMALE_01_v1.svg",
+      "bytes": 3664
+    },
+    {
+      "key": "lab_owner_female_01_png",
+      "itemNumber": "2",
+      "labelTr": "LAB_OWNER_FEMALE_01 (Mevcut V1 · Elif) (1680×2080 PNG)",
+      "format": "PNG",
+      "fileName": "LAB_OWNER_FEMALE_01_v1_1680x2080.png",
+      "publicUrl": "/exports/character_visual_audit/LAB_OWNER_FEMALE_01_v1_1680x2080.png",
+      "bytes": 104669,
+      "widthPx": 1680,
+      "heightPx": 2080
+    },
+    {
+      "key": "lab_vet_female_01_svg",
+      "itemNumber": "3",
+      "labelTr": "LAB_VET_FEMALE_01 (Mevcut V1 · Dr. Zeynep) (SVG)",
+      "format": "SVG",
+      "fileName": "LAB_VET_FEMALE_01_v1.svg",
+      "publicUrl": "/exports/character_visual_audit/LAB_VET_FEMALE_01_v1.svg",
+      "bytes": 3932
+    },
+    {
+      "key": "lab_vet_female_01_png",
+      "itemNumber": "3",
+      "labelTr": "LAB_VET_FEMALE_01 (Mevcut V1 · Dr. Zeynep) (1680×2080 PNG)",
+      "format": "PNG",
+      "fileName": "LAB_VET_FEMALE_01_v1_1680x2080.png",
+      "publicUrl": "/exports/character_visual_audit/LAB_VET_FEMALE_01_v1_1680x2080.png",
+      "bytes": 115210,
+      "widthPx": 1680,
+      "heightPx": 2080
+    },
+    {
+      "key": "scale_comparison_svg",
+      "itemNumber": "4",
+      "labelTr": "Karakterler Aynı Ölçekte Karşılaştırma Görseli (SVG)",
+      "format": "SVG",
+      "fileName": "character_scale_comparison.svg",
+      "publicUrl": "/exports/character_visual_audit/character_scale_comparison.svg",
+      "bytes": 22006
+    },
+    {
+      "key": "scale_comparison_png",
+      "itemNumber": "4",
+      "labelTr": "Karakterler Aynı Ölçekte Karşılaştırma Görseli (2760×1220 PNG)",
+      "format": "PNG",
+      "fileName": "character_scale_comparison_2760x1220.png",
+      "publicUrl": "/exports/character_visual_audit/character_scale_comparison_2760x1220.png",
+      "bytes": 291046,
+      "widthPx": 2760,
+      "heightPx": 1220
+    },
+    {
+      "key": "cat_turnaround_svg",
+      "itemNumber": "5",
+      "labelTr": "LAB_CAT_01 4 Açı Turnaround Görseli (SVG)",
+      "format": "SVG",
+      "fileName": "LAB_CAT_01_turnaround_4_angles.svg",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_turnaround_4_angles.svg",
+      "bytes": 43307
+    },
+    {
+      "key": "cat_turnaround_png",
+      "itemNumber": "5",
+      "labelTr": "LAB_CAT_01 4 Açı Turnaround Görseli (2640×930 PNG)",
+      "format": "PNG",
+      "fileName": "LAB_CAT_01_turnaround_4_angles_2640x930.png",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_turnaround_4_angles_2640x930.png",
+      "bytes": 346413,
+      "widthPx": 2640,
+      "heightPx": 930
+    },
+    {
+      "key": "cat_expressions_svg",
+      "itemNumber": "6",
+      "labelTr": "LAB_CAT_01 12 Yüz İfadesi Karşılaştırma Görseli (SVG)",
+      "format": "SVG",
+      "fileName": "LAB_CAT_01_12_expressions.svg",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_12_expressions.svg",
+      "bytes": 169826
+    },
+    {
+      "key": "cat_expressions_png",
+      "itemNumber": "6",
+      "labelTr": "LAB_CAT_01 12 Yüz İfadesi Karşılaştırma Görseli (2640×2378 PNG)",
+      "format": "PNG",
+      "fileName": "LAB_CAT_01_12_expressions_2640x2378.png",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_12_expressions_2640x2378.png",
+      "bytes": 1079914,
+      "widthPx": 2640,
+      "heightPx": 2378
+    },
+    {
+      "key": "cat_rig_skeleton_svg",
+      "itemNumber": "7",
+      "labelTr": "LAB_CAT_01 Mevcut İskelet & IK Rigi (SVG)",
+      "format": "SVG",
+      "fileName": "LAB_CAT_01_existing_rig_skeleton.svg",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_existing_rig_skeleton.svg",
+      "bytes": 14488
+    },
+    {
+      "key": "cat_rig_skeleton_png",
+      "itemNumber": "7",
+      "labelTr": "LAB_CAT_01 Mevcut İskelet & IK Rigi (1680×2080 PNG)",
+      "format": "PNG",
+      "fileName": "LAB_CAT_01_existing_rig_skeleton_1680x2080.png",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_existing_rig_skeleton_1680x2080.png",
+      "bytes": 295186,
+      "widthPx": 1680,
+      "heightPx": 2080
+    },
+    {
+      "key": "cat_rig_json",
+      "itemNumber": "7",
+      "labelTr": "LAB_CAT_01 Mevcut Rig Teknik Spesifikasyonu (JSON)",
+      "format": "JSON",
+      "fileName": "LAB_CAT_01_existing_rig_spec.json",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_existing_rig_spec.json",
+      "bytes": 6002
+    },
+    {
+      "key": "cat_walk_mp4",
+      "itemNumber": "8",
+      "labelTr": "LAB_CAT_01 Mevcut Yürüyüş Animasyonu (60 Kare · 30 FPS H.264 MP4)",
+      "format": "MP4",
+      "fileName": "LAB_CAT_01_walk_cycle.mp4",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_walk_cycle.mp4",
+      "bytes": 343068,
+      "widthPx": 840,
+      "heightPx": 1040
+    },
+    {
+      "key": "cat_walk_json",
+      "itemNumber": "8",
+      "labelTr": "LAB_CAT_01 Yürüyüş Kare Verisi (JSON)",
+      "format": "JSON",
+      "fileName": "LAB_CAT_01_walk_frames_30fps.json",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_walk_frames_30fps.json",
+      "bytes": 75594
+    },
+    {
+      "key": "design_a_svg",
+      "itemNumber": "9A",
+      "labelTr": "Tasarım A · Premium Cartoon (SVG)",
+      "format": "SVG",
+      "fileName": "LAB_CAT_01_design_A_premium_cartoon.svg",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_design_A_premium_cartoon.svg",
+      "bytes": 18218
+    },
+    {
+      "key": "design_a_png",
+      "itemNumber": "9A",
+      "labelTr": "Tasarım A · Premium Cartoon (1680×2080 PNG)",
+      "format": "PNG",
+      "fileName": "LAB_CAT_01_design_A_premium_cartoon_1680x2080.png",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_design_A_premium_cartoon_1680x2080.png",
+      "bytes": 485708,
+      "widthPx": 1680,
+      "heightPx": 2080
+    },
+    {
+      "key": "design_b_svg",
+      "itemNumber": "9B",
+      "labelTr": "Tasarım B · Expressive Cartoon (SVG)",
+      "format": "SVG",
+      "fileName": "LAB_CAT_01_design_B_expressive_cartoon.svg",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_design_B_expressive_cartoon.svg",
+      "bytes": 18300
+    },
+    {
+      "key": "design_b_png",
+      "itemNumber": "9B",
+      "labelTr": "Tasarım B · Expressive Cartoon (1680×2080 PNG)",
+      "format": "PNG",
+      "fileName": "LAB_CAT_01_design_B_expressive_cartoon_1680x2080.png",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_design_B_expressive_cartoon_1680x2080.png",
+      "bytes": 500523,
+      "widthPx": 1680,
+      "heightPx": 2080
+    },
+    {
+      "key": "design_c_svg",
+      "itemNumber": "9C",
+      "labelTr": "Tasarım C · Hand-Drawn Premium (SVG)",
+      "format": "SVG",
+      "fileName": "LAB_CAT_01_design_C_hand_drawn.svg",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_design_C_hand_drawn.svg",
+      "bytes": 17986
+    },
+    {
+      "key": "design_c_png",
+      "itemNumber": "9C",
+      "labelTr": "Tasarım C · Hand-Drawn Premium (1680×2080 PNG)",
+      "format": "PNG",
+      "fileName": "LAB_CAT_01_design_C_hand_drawn_1680x2080.png",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_design_C_hand_drawn_1680x2080.png",
+      "bytes": 416229,
+      "widthPx": 1680,
+      "heightPx": 2080
+    },
+    {
+      "key": "comparison_4way_svg",
+      "itemNumber": "9",
+      "labelTr": "Eski V1 vs Tasarım A / B / C Karşılaştırma Görseli (SVG)",
+      "format": "SVG",
+      "fileName": "LAB_CAT_01_4way_comparison.svg",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_4way_comparison.svg",
+      "bytes": 71379
+    },
+    {
+      "key": "comparison_4way_png",
+      "itemNumber": "9",
+      "labelTr": "Eski V1 vs Tasarım A / B / C Karşılaştırma Görseli (2640×930 PNG)",
+      "format": "PNG",
+      "fileName": "LAB_CAT_01_4way_comparison_2640x930.png",
+      "publicUrl": "/exports/character_visual_audit/LAB_CAT_01_4way_comparison_2640x930.png",
+      "bytes": 561851,
+      "widthPx": 2640,
+      "heightPx": 930
+    }
+  ],
+  "honestAssetInventory": {
+    "existingRigs": [
+      {
+        "characterId": "LAB_CAT_01",
+        "exists": true,
+        "source": "src/rig/catRigEngine.ts",
+        "noteTr": "2-kemikli analitik IK + 5-eklemli kuyruk + kulak/yüz rigi mevcut ve dışa aktarıldı."
+      },
+      {
+        "characterId": "LAB_OWNER_FEMALE_01",
+        "exists": false,
+        "source": null,
+        "noteTr": "Mevcut değil — yalnızca tek pozlu statik SVG mevcuttur, rig dosyası henüz oluşturulmamıştır."
+      },
+      {
+        "characterId": "LAB_VET_FEMALE_01",
+        "exists": false,
+        "source": null,
+        "noteTr": "Mevcut değil — yalnızca tek pozlu statik SVG mevcuttur, rig dosyası henüz oluşturulmamıştır."
+      }
+    ],
+    "existingSpriteAtlases": {
+      "v1SpriteAtlasExists": false,
+      "noteTr": "Mevcut V1 karakterler için ayrıştırılmış PNG Sprite Atlas dosyası yoktur; yalnızca SVG içi <g id=\"layer_*\"> katmanları mevcuttur. V1.2 LAB_CAT_01 için 8-parçalı Hibrit Sprite Atlas önizleme üreticisi mevcuttur."
+    },
+    "existingWalkAnimationMp4": {
+      "exists": true,
+      "source": "src/motion/catMotionEngine.ts + src/rig/catRigEngine.ts",
+      "noteTr": "Mevcut V1 LAB_CAT_01 yürüyüş döngüsü gerçek 30 FPS H.264 MP4 olarak dışa aktarıldı."
+    }
+  }
+}

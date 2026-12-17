@@ -1,0 +1,104 @@
+{
+  "characterId": "LAB_CAT_01",
+  "version": "V1.3-REF",
+  "atlasWidth": 1045,
+  "atlasHeight": 737,
+  "frames": {
+    "head_side": {
+      "labelTr": "Baş & Yüz (Yan)",
+      "fileName": "part_head_side.png",
+      "x": 12,
+      "y": 12,
+      "w": 227,
+      "h": 273
+    },
+    "head_front": {
+      "labelTr": "Baş & Yüz (Ön)",
+      "fileName": "part_head_front.png",
+      "x": 251,
+      "y": 12,
+      "w": 263,
+      "h": 233
+    },
+    "head_three_quarter": {
+      "labelTr": "Baş & Yüz (3/4)",
+      "fileName": "part_head_three_quarter.png",
+      "x": 526,
+      "y": 12,
+      "w": 285,
+      "h": 253
+    },
+    "torso": {
+      "labelTr": "Gövde & Göğüs Kürkü",
+      "fileName": "part_torso.png",
+      "x": 823,
+      "y": 12,
+      "w": 210,
+      "h": 191
+    },
+    "tail": {
+      "labelTr": "Kuyruk (Deforme Mesh)",
+      "fileName": "part_tail.png",
+      "x": 12,
+      "y": 297,
+      "w": 131,
+      "h": 214
+    },
+    "ear_left": {
+      "labelTr": "Sol Kulak",
+      "fileName": "part_ear_left.png",
+      "x": 251,
+      "y": 297,
+      "w": 85,
+      "h": 121
+    },
+    "ear_right": {
+      "labelTr": "Sağ Kulak",
+      "fileName": "part_ear_right.png",
+      "x": 526,
+      "y": 297,
+      "w": 125,
+      "h": 121
+    },
+    "collar_tag": {
+      "labelTr": "Tasma & Pati Madalyon",
+      "fileName": "part_collar_tag.png",
+      "x": 823,
+      "y": 297,
+      "w": 125,
+      "h": 71
+    },
+    "leg_front_near": {
+      "labelTr": "Ön Bacak (Yakın)",
+      "fileName": "part_leg_front_near.png",
+      "x": 12,
+      "y": 523,
+      "w": 109,
+      "h": 194
+    },
+    "leg_front_far": {
+      "labelTr": "Ön Bacak (Uzak)",
+      "fileName": "part_leg_front_far.png",
+      "x": 251,
+      "y": 523,
+      "w": 109,
+      "h": 194
+    },
+    "leg_hind_near": {
+      "labelTr": "Arka Bacak (Yakın)",
+      "fileName": "part_leg_hind_near.png",
+      "x": 526,
+      "y": 523,
+      "w": 135,
+      "h": 202
+    },
+    "leg_hind_far": {
+      "labelTr": "Arka Bacak (Uzak)",
+      "fileName": "part_leg_hind_far.png",
+      "x": 823,
+      "y": 523,
+      "w": 135,
+      "h": 202
+    }
+  }
+}
